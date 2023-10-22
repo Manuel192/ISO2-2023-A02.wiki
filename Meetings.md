@@ -5,7 +5,7 @@
 On the following sections, we will be updating information about the meetings held during the realization of the project. Stay tuned not to lose any new content!
 
 ## Meetings held
-* Meeting 1
+* [Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-1)
 
 # Meeting 1
 
