@@ -79,6 +79,8 @@ Last but not least, we made a tentative planning for some things to be done befo
 2. Make a tentative "requirement tree" for further organization (Assigned to **Team 2**).
 3. Gather knowledge about Visual Paradigm to teach unfamiliarized members and make a Visual Paradigm Repository (Assigned to **Team 3**).
 
+# Meeting 2
+
 
 
 
