@@ -6,9 +6,14 @@ This page is dedicated to advancements made on the Iteration 0 on the "Attendanc
 
 ## Index
 
-*
-*
-*
+*[ The need for an approach](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0#the-need-for-an-approach)
+
+*[ Let in the Requirements!](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0#let-in-the-requirements-!)
+
+*[ Let in the Use Cases!](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0#let-in-the-use-cases-!)
+
+*[ Simply Prioritize](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0#simply-prioritize)
+
 ## The need for an approach
 
 Before extracting any valuable requirements from the project instructions, we need a way to organize the structure of the system (Or how some team members like to call it, the "Puzzle made of Puzzles").
