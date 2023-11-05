@@ -9,11 +9,11 @@ On the following sections, we will be updating information about the meetings he
 
 # Meeting 1
 
-## Purpose
+* **Purpose**
 
 130 minute meeting held at Saturday, the 21st of October, 4:00 PM. It is a first-contact meeting to organize our working methodology and the team organization, as well as to see together the instructions given for the project by the UCLM.
 
-## Attendee list
+* **Attendee list**
 
 >- Elena Ballesteros Morallón 
 >- Dilan Kubay
@@ -23,11 +23,11 @@ On the following sections, we will be updating information about the meetings he
 >- Miguel Ángel Ruiz Arreaza
 >- Aymina Yilik
 
-## Accomplishments
+* **Accomplishments**
 
 The following things were accomplish in this first meeting:
 
-### 1. Role Assignment
+1. Role Assignment
 
 We discussed the existence of some roles with special responsibilities, coming to the conclusion we would have two special Team Roles:
 
@@ -35,43 +35,43 @@ We discussed the existence of some roles with special responsibilities, coming t
 
 * **Secretary**: The main role of the Secretary is to **reflect the project's progress by updating the project Wiki**. This means taking notes for meeting reports, advancement reports and take care of the look of the Project's development documentation. The Secretary will also discuss suggestions of other team members about changing the Wiki organization or text format.
 
-### 2. Team Organization
+2. Team Organization
 
 Being a Development Team of **seven people**, we will organize ourselves into three different working subgroups: two pairs and one triplet, which will **work in an independent but colaborative way** to split the workload in simple and small tasks.
 
-### 3. Requirements Overview
+3. Requirements Overview
 
 The team read the project requirements altogether and began to make a sketchy idea on what is being asked for in each module, but it will need further organization in the following meetings.
 
-## Decisions Taken
+* **Decisions Taken**
 
 During the meeting, several decisions were made:
 
-### 1. Special role Assignment
+1. Special role Assignment
 
 To select the ones holding the special roles of the team, an initial discussion was held, followed by the definition of the candidates and a final voting made by all the team. The results were the following:
 
-* **Manuel Perales Briones was elected Project Leader**.
+  **Manuel Perales Briones was elected Project Leader**.
 
-* **Miguel Ángel Ruiz Arreaza was elected as Secretary**.
+  **Miguel Ángel Ruiz Arreaza was elected as Secretary**.
 
-### 2. Team Assignment
+2. Team Assignment
 
 The working subgroups mentioned earlier were selected considering variety and working synergies. The organization ended up this way:
 
-* **TEAM 1:** Miguel Ángel Ruiz Arreaza, Manuel Perales Briones, Dilan Kubay.
-* **TEAM 2:** Helena Neves García, Aymina Yilik.
-* **TEAM 3:** Elena Ballesteros Morallón, Lucía Martín Serrano.
+ * **TEAM 1:** Miguel Ángel Ruiz Arreaza, Manuel Perales Briones, Dilan Kubay.
+ * **TEAM 2:** Helena Neves García, Aymina Yilik.
+ * **TEAM 3:** Elena Ballesteros Morallón, Lucía Martín Serrano.
 
-### 3. Meeting Time Interval Selection
+3. Meeting Time Interval Selection
 
 The meeting schedule has been chosen using the Online Platform [whent2meet](when2meet.com), coming to the conclusion that, under normal conditions, meetings will be held on Saturday Afternoons.
 
-### 4. Working Methodology Selection
+4. Working Methodology Selection
 
 After reading the project requirements, we will follow the Unified Process of Development (UPD) methodology. This will mean very main version of the system will be produced within a cycle, composed by 4 phases (Inception, Elaboration, Construction and Transition), accomplished after multiple iterations.
 
-## Objectives for the next meeting
+* **Objectives for the next meeting**
 
 Last but not least, we made a tentative planning for some things to be done before the next meeting. These tasks are:
 
