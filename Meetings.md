@@ -85,7 +85,7 @@ Last but not least, we made a tentative planning for some things to be done befo
 
 * **Purpose**
 
-150-minute meeting held at November 4th, 4.00 PM. Now that the subteams are organized and some additional skills have been gained, the team is now ready to accept its first task: creating the project plan.
+150-minute meeting held at November 4th, 4.00 PM. Now that the subteams are organized and some additional skills have been gained in class during the sessions dedicated to the theoretical work, the team is now ready to accept its first task: creating the project plan.
 
 * **Attendance List**
 
@@ -135,13 +135,13 @@ According to progress made on the meeting, the leader assigned the following tas
 
 Each working subgroup will be assigned a set of Use Cases to make the distribution of the efforts of the Use Cases:
 
-* Group A: Use cases ranging from 6 to 10.
-* Group B: Use cases ranging from 11 to 16.
-* Group C: Use cases ranging from 1 to 5.
+* Group A: Use cases ranging from 1 to 5.
+* Group B: Use cases ranging from 6 to 10.
+* Group C: Use cases ranging from 11 to 16.
 
 2. Visual Paradigm issue solving
 
-Group A has been assigned the task to solve some issues and find the answer to some questions about Visual Paradigm. The first one, related to the activation key not working and, the second, about putting the Visual Paradigm project files to the project.
+Group B has been assigned the task to solve some issues and find the answer to some questions about Visual Paradigm. The first one, related to the activation key not working and, the second, about putting the Visual Paradigm project files to the project.
 
 
 
