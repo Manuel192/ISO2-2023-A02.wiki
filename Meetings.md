@@ -115,7 +115,7 @@ We **agreed upon a list of requirements** to be extracted from the project instr
 
 In order to define the number of systems to develop and how to organize and plan the steps for their completion, we needed to have a way to see the full picture of these components. We concluded that **we will develop 4 different systems, each of these considered as a set of modules**. This approach is tentative, so it may change throughout the development of the project if a better one is found and agreed upon.
 
-For further detail of this approach, see 
+For further detail of this approach, see: 
 
 2. Definition of Requirements, Use Cases and Priorities
 
