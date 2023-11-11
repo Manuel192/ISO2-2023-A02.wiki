@@ -166,15 +166,15 @@ Tasks assigned for the previous meeting were all accomplished, so only little tw
 
 2. Iteration definition
 
-We defined up to 16 iterations (An iteration per use case). The number of Iterations were defined according to the priority of each Use Case.
+We defined up to **16 iterations** (An iteration per use case). The number of Iterations were defined according to the priority of each Use Case.
 
 3. Iteration Task Splitting
 
-An attempt was made to define the tasks (RADIT) for each Iteration and splitting it among the different subgroups. There was some confusion regarding the kind of discipline distribution and whether the tasks overlapped, but by the next week they will be solved (thus producing the project plan in no time).
+An attempt was made to **define the tasks (RADIT) for each Iteration and splitting it among the different subgroups**. There was some confusion regarding the kind of discipline distribution and whether the tasks overlapped, but by the next week they will be solved (thus producing the project plan in no time).
 
 4. Basic Configuration Management Decisions
 
-Some interesting decisions were taken prior to the definition of the Project's Configuration Management. Some of them include the Branch Distribution and the election of the CCB.
+Some interesting decisions were taken prior to the definition of the **Project's Configuration Management**. Some of them include the Branch Distribution and the election of the CCB.
 
 * **Decisions Taken**
 
