@@ -143,6 +143,8 @@ Each working subgroup will be assigned a set of Use Cases to make the distributi
 
 Group B has been assigned the task to solve some issues and find the answer to some questions about Visual Paradigm. The first one, related to the activation key not working and, the second, about putting the Visual Paradigm project files to the project.
 
+# Meeting 3
+
 
 
 
