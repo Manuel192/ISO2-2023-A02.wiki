@@ -8,6 +8,7 @@ On the following sections, we will be updating information about the meetings he
 
 * [Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-1)
 * [Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-2)
+* [Meeting 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-3)
 
 # Meeting 1
 
