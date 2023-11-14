@@ -62,9 +62,9 @@ To select the ones holding the special roles of the team, an initial discussion 
 
 The working subgroups mentioned earlier were selected considering variety and working synergies. The organization ended up this way:
 
- * **TEAM 1:** Miguel Ángel Ruiz Arreaza, Manuel Perales Briones, Dilan Kubay.
- * **TEAM 2:** Helena Neves García, Aymina Yilik.
- * **TEAM 3:** Elena Ballesteros Morallón, Lucía Martín Serrano.
+ * **Group A:** Helena Neves García, Aymina Yilik.
+ * **Group B:** Miguel Ángel Ruiz Arreaza, Manuel Perales Briones, Dilan Kubay.
+ * **Group C:** Elena Ballesteros Morallón, Lucía Martín Serrano.
 
 3. Meeting Time Interval Selection
 
