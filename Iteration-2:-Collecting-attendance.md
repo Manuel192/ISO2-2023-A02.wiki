@@ -5,8 +5,8 @@ This page is about iteration 2, which will consist of developing FR2 and UC2 (Co
 
 ## Index
 
-* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Requirements)
-* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Analysis)
+* [Requirements](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Requirements)
+* [Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Analysis)
 
 
 
