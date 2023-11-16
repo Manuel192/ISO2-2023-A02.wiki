@@ -1,0 +1,25 @@
+## What is it about?
+
+This page is about iteration 2, which will consist of developing FR2 and UC2 (Collect attendance from an specific event). This FR2 is part of the organizer and server modules.
+
+
+## Index
+
+* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Requirements)
+* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2:-Collecting attendance#Analysis)
+
+
+
+## Requirements
+
+Done by Helena and Aymina.
+
+This second iteration corresponds to the FR2 and UC2, about collecting attendance. "Open a particular event to **collect** student **attendance**".
+
+This means that we need to create some queries in order to obtain the results from the database where we store the events details and their attendees. Students can registser by pin, QR or bluetooth if the event is face-to-face.
+
+
+## Analysis
+
+
+
