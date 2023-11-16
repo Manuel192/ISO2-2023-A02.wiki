@@ -4,8 +4,8 @@ This page is about iteration 1, which will consist of developing FR1 and UC1 (Ad
 
 ## Index
 
-* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1#Requirements)
-* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1#Analysis)
+* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Requirements)
+* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Analysis)
 
 
 
