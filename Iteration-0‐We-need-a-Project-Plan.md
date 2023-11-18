@@ -78,7 +78,7 @@ In order to tackle critical functions first, a risk analysis has been made and d
 ## Estimated Efforts
 
 The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File, which can be downloaded by clicking [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401398/Requirements.IT0.xlsx).
-As it can be seen on the Figure 1, the total estimated effort for the project is 74 working days.
+As it can be seen on the File, the total estimated effort for the project is 74 working days.
 
 ## Project Cost
 
