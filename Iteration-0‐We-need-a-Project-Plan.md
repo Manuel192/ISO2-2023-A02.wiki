@@ -77,7 +77,8 @@ In order to tackle critical functions first, a risk analysis has been made and d
 
 ## Estimated Efforts
 
-The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the following image (the file containing these tables has been uploaded to the wiki): 
+The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File:
+
 
 
 As it can be seen on the Figure 1, the total estimated effort for the project is 74 working days.
@@ -86,11 +87,12 @@ As it can be seen on the Figure 1, the total estimated effort for the project is
 
 The team has estimated the cost of the project, which is the sum of the costs of each of the Use Cases plus some additional costs, such as the cost per desk, the cost per building and the fixed costs for the Inception and Transition phases. The cost of each Use Case is the product of the estimated effort and the cost per hour of each team member.
 
-The final cost of the project can be seen on Figure 1: 48150€.
+The final cost of the project can be seen on the Requirements File: 48150€.
 
 ## Project Calendar
-
-The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of February and ends on February the 22nd. The calendar can be seen on Figure 2.
-
+The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of February and ends on February the 22nd.
 
 As a final remark, the file containing the project calendar has been uploaded to the wiki.
+[Project Calendar.xlsx](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401400/Project.Calendar.xlsx)
+
+[Requirements IT0.xlsx](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401398/Requirements.IT0.xlsx)
