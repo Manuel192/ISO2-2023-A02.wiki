@@ -7,6 +7,7 @@ On the following sections, we will be updating information about the meetings he
 * [Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-1)
 * [Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-2)
 * [Meeting 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-3)
+* [Meeting 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-4)
 
 # Meeting 1
 
@@ -192,5 +193,60 @@ We decided to follow the standard Git Flow for the Project. Having 5 different B
 * **Tasks for the next meeting**
 
 All working subgroups need to collaborate to produce an ultimate Task distribution for the project plan. 
+
+# Meeting 4
+
+* **Purpose**
+
+120 minute meeting, held at Saturday, November the 18th at 4.00 PM, along with an additional 90 minute emergency meeting held at Thursday, November the 16th, 11.00 AM. The main purpose of the meeting is to finish the project plan (with everything related to it) and start working on the first iteration.
+
+* **Attendance List**
+
+>- Elena Ballesteros Morallón
+>- Dilan Kubay
+>- Lucía Martín Serrano
+>- Helena Neves García
+>- Manuel Perales Briones
+>- Miguel Ángel Ruiz Arreaza
+>- Aymina Yilik
+
+* **Accomplishments**
+
+1. Completion of the Project Plan
+
+The Stablishment of a timeline in the project plan was made. The tasks were split in the timeline according to the effort weights assigned to each task and the total price of the project was calculated. with a time and cost budget, the project plan was stated as finished. But it will be updated as the project progresses in case some issues appaear concerning it.
+
+2. First Iteration
+
+As soon as the project plan was finished, the team started working on the first iteration. The first iteration is about the creation of the the first CRUD operations. Any progress on this or any other iteration will be reflected in the *issues* section of the [Project's GitHub Repository](https://github.com/ManuehGitHub/ISO2-2023-A02/issues).
+
+3. Configuration Management
+
+We defined the basis of the Configuration Management for the project. That is, the processes applied for chage proposals, versioning, branching, software construction and release management. More details in the [Configuration Management Section](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Configuration-Management).
+
+4. Quality Management
+
+According to the instructions, we decided the standard characteristics that our project would fulfill to reach an adequate level of quality regarding its intended use. The team will be working on foreseeing the impact on their fulfillment on the project plan and provide a solution to it before next Friday.
+
+* **Decisions Taken**
+
+1. Issue: Time overestimations
+
+As Iteration 1 was being executed throughout the week, some of our members noticed that the time estimations for the tasks were too high. This was due to the fact that the team was not familiarized with the execution of projects and how much would the tasks take. This issue was solved by the middle of the week (in the submeeting), changing the project plan and reducing the time weights for some of the efforts.
+
+2. Project Architecture baseline
+
+The team discussed about the set of requirements that would be needed to produce a first version of the project. The conclusion was that the first version would be composed by Use Cases 1 to 4, since they provide functionality to every module of the project. Dedicating the rest on Construction. More details on the [Section for Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0-We-need-a-Project-Plan).
+
+* **Tasks for the next meeting**
+
+1. Weekly Task Distribution
+
+Soon, an issue will be created for the tasks to be faced next week. These will be made according to the project plan and the decisions taken on the meeting.
+
+2. Quality Management
+
+The team will be working on foreseeing the impact on the fulfillment of three standard quality characteristics in the project plan and provide a solution to it. These characteristics are Adaptability, non-repudiation and the Capability to be analyzed.
+ 
 
 
