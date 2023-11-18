@@ -29,7 +29,7 @@ Anytime a change is to be made to the project, the following steps must be follo
 
     4. The Project Leader will review the inminent change and decide whether to approve it or not. If approved, the Project Leader will do the corresponding merges and close the issue.
 
-3. Version Management
+## Version Management
 
 The team will use semantic versioning for the project versioning. The version will be updated in the following cases:
 
@@ -65,7 +65,7 @@ The team will use semantic versioning for the project versioning. The version wi
         y: minor changes that do not break compatibility with interacting classes
         z: bugfixes/patches
 
-4. Branch Management
+## Branch Management
 
 The team will use the following branches:
 
@@ -75,13 +75,13 @@ The team will use the following branches:
 * release branches: These branches will be created for pre-release bugfixes. After they are all done, they will be merged into the main branch.
 * hotfix branches: Used for fixing bugs in the main branch. After they are all done, they will be merged into the main branch.
 
-5. Software Construction Management
+## Software Construction Management
 
 The Software Construction management tasks and dependency assignments will be performed by the Tool **Maven**.
 
 The team will make a build of the project once the iteration is finished. Any bug encountered for each build will be fixed and a new build will be made. We will follow this procedure until a stable version of the increment is reached.
 
-6. Release Management
+## Release Management
 
 A release plan will be made at the end of each iteration implementation phase. This release plan should include main details about software use and the corresponding executable code. After delivering the slice of the product, the customers can try it out to give feedback to the team, that is, stating the version as a Beta version.
 
