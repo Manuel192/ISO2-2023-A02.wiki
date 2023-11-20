@@ -4,11 +4,11 @@ This page is about iteration 1, which will consist of developing FR1 and UC1 (Ad
 
 ## Index
 
-* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#Requirements)
-* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#Analysis)
-* [ Design ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#Design)
-* [ Implementation ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#Implementation)
-* [ Testing ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#Testing)
+* [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#requirements)
+* [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#analysis)
+* [ Design ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#design)
+* [ Implementation ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#implementation)
+* [ Testing ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations#testing)
 
 
 ## Requirements
