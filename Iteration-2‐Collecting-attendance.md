@@ -28,10 +28,10 @@ Done by Helena and Aymina.
 ![It2-Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/cafb1fe8-6235-4157-8201-338575b9b013)
 
 
-##Design
+## Design
 
 
-##Implementation
+## Implementation
 
 
-#Testing
+## Testing
