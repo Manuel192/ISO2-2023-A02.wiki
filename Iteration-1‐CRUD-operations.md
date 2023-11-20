@@ -6,7 +6,9 @@ This page is about iteration 1, which will consist of developing FR1 and UC1 (Ad
 
 * [ Requirements ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Requirements)
 * [ Analysis ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Analysis)
-
+* [ Design ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Design)
+* [ Implementation ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Implementation)
+* [ Testing ](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1:-CRUD-operations#Testing)
 
 
 ## Requirements
@@ -26,3 +28,8 @@ Done by Elena and Lucia.
 
 ![It1-Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/80e36917-8a4d-438e-a472-6811ecb431b8)
 
+## Design
+
+## Implementation
+
+## Testing
