@@ -4,6 +4,11 @@ This section has the goal of informing about the plan, procedures, and the rest 
 
 ## Index
 
+- [Change Management](#change-management)
+- [Version Management](#version-management)
+- [Branch Management](#branch-management)
+- [Software Construction Management](#software-construction-management)
+- [Release Management](#release-management)
 
 ## Change Management
 
