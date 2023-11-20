@@ -27,7 +27,7 @@ Anytime a change is to be made to the project, the following steps must be follo
 
     3. The team starts working on the change. When all tasks are done, the team will notify the Project Leader.
 
-    4. The Project Leader will review the inminent change and decide whether to approve it or not. If approved, the Project Leader will do the corresponding merges and close the issue.
+    4. The Project Leader will review the imminent change and decide whether to approve it or not. If approved, the Project Leader will do the corresponding merges and close the issue.
 
 ## Version Management
 
@@ -41,6 +41,8 @@ The team will use semantic versioning for the project versioning. The version wi
         y: minor features
         z: bugfixes/patches
 
+The **x** is increased when we finish a cycle, the **y** is incremented when we finish an iteration and the **z** is increased when there is a bugfix or we add a patch.
+
 * Module Versioning
 
     **x.y.z**
@@ -48,6 +50,8 @@ The team will use semantic versioning for the project versioning. The version wi
         x: major Integration
         y: minor Integration
         z: bugfixes/patches
+
+The **x** is increased when we add a new package or packages, the **y** is incremented when we add a new class or classes and the **z** is increased when there is a bugfix or we add a patch.
 
 * Package Versioning
 
@@ -57,6 +61,8 @@ The team will use semantic versioning for the project versioning. The version wi
         y: minor Integration
         z: bugfixes/patches
 
+The **x** is increased when we add a new class or classes, the **y** is incremented when we add a new method or methods and the **z** is increased when there is a bugfix or we add a patch.
+
 * Class Versioning
 
     **x.y.z**
@@ -65,6 +71,8 @@ The team will use semantic versioning for the project versioning. The version wi
         y: minor changes that do not break compatibility with interacting classes
         z: bugfixes/patches
 
+The **x** is increased when those that make the current state incompatible with the previous classes, the **y** is incremented when we make any change that does not affect compatibility and the **z** is increased when there is a bugfix or we add a patch.
+
 ## Branch Management
 
 The team will use the following branches:
@@ -72,7 +80,7 @@ The team will use the following branches:
 * Main: This branch will contain the latest stable version of the project. It will be updated with every release.
 * Develop: This branch contains advancements in the developments of the project features.
 * Feature branches: These branches will be created for every feature to be implemented. There will be a branch for every iteration
-* release branches: These branches will be created for pre-release bugfixes. After they are all done, they will be merged into the main branch.
+* release branches: These branches will be created for pre-release bugfixes. After they are all done, they will be merged into the main branch. We will make another release branch when all the current ones are being used.
 * hotfix branches: Used for fixing bugs in the main branch. After they are all done, they will be merged into the main branch.
 
 ## Software Construction Management
@@ -83,5 +91,5 @@ The team will make a build of the project once the iteration is finished. Any bu
 
 ## Release Management
 
-A release plan will be made at the end of each iteration implementation phase. This release plan should include main details about software use and the corresponding executable code. After delivering the slice of the product, the customers can try it out to give feedback to the team, that is, stating the version as a Beta version.
+A release plan will be made at the end of each iteration implementation phase. This release plan should include main details about software use and the corresponding executable code. First, we will release an "Alpha" version which is reduced for a small number of stakeholders (testers from the development team). After correcting the alpha release, the customers can try it out to give feedback to the team, that is, stating the version as a Beta version.
 
