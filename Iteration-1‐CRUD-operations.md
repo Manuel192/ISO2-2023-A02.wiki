@@ -1,6 +1,6 @@
 ## What is it about?
 
-This page is about iteration 1, which will consist of developing FR1 and UC1 (Add, delete, edit, display and plan an event). This FR1 is part of the organizer and server modules
+This page is about iteration 1, which will consist of developing FR1 and UC1 (Add, delete, edit, display and plan an event). This FR1 is part of the organizer and server modules.
 
 ## Index
 
@@ -39,6 +39,6 @@ The design involves a Class Diagram regarding the different Models and views of 
 ## Implementation
 Done by Miguel Ángel, Manuel and Dilan.
 
-Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project. Then, we completed the remaining functionality by ourselves
+Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project. Then, we completed the remaining functionality by ourselves.
 
 ## Testing
