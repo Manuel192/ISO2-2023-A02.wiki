@@ -32,7 +32,8 @@ Done by Helena and Aymina.
 
 Done by Lucia and Elena
 
-![It2-Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/80d7430a-3e13-42f0-810a-a4f6b7fb07ab)
+![It2-Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/a22051a7-4250-4cef-a3ed-d4a5dd3bc28a)
+
 
 ## Implementation
 
