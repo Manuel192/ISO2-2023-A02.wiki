@@ -30,6 +30,9 @@ Done by Helena and Aymina.
 
 ## Design
 
+Done by Lucia and Elena
+
+![It2-Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/80d7430a-3e13-42f0-810a-a4f6b7fb07ab)
 
 ## Implementation
 
