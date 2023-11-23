@@ -248,5 +248,41 @@ Soon, an issue will be created for the tasks to be faced next week. These will b
 
 The team will be working on foreseeing the impact on the fulfillment of three standard quality characteristics in the project plan and provide a solution to it. These characteristics are Adaptability, non-repudiation and the Capability to be analyzed.
  
+# Emergency Meeting 1
+
+* **Purpose**
+
+240 minute meeting, whose point is to discuss some issues realized by feedback and their impact to the project plan and organization. As well, we will need to progress on finishing the Inception phase once and for all.
+
+* **Issues**
+
+1. Fix Functional Grouping
+
+The team realized that the aim of functional grouping was to simplify calculi on effort weights, but the team also applied it to group requirements of different systems into a common functional requirement, which is not correct since functional requirements must be distinguished by system.
+
+Our solution is to change the names of the requirements by adding a prefix (ORG for Organizer, ATT for Attendee, MAN for Manager), and then grouping it by Use Cases.
+
+2. Traceability in Iterations
+
+Our current organization does not provide real traceability of the contributions made to each system, the only name of the iteration does not provide enough information about the systems which are going to see an increment.
+
+The solution proposed includes changes on the plannification: The names of the affected systems will be written alongside the iteration number. Moreover, we have added a distinct red border indicating in which days a commit can be expected.
+
+3. Branching readjustment
+
+The branching system proposed at our initial configuration management plan was found inadecuate for the scope of our project, since a single main branch corresponds to a single system (Our architecture counts 4 systems). The most sensible decision is to define a new branching system.
+
+The new branching management defines 4 main branches (one for each system), each one with a self instance of the previously defined 4 branches. Here are two examples:
+
+* main_ORG --> feature_ORG, develop_ORG, release_ORG, hotfix_ORG
+* main_ATT --> feature_ATT, develop_ATT, release_ATT, hotfix_ATT
+
+Additionally, a new specific branch for the Documentation of the project will be created: the documentation branch
+
+5. Use Case Diagram fix
+
+The Use Case Diagrams were wrong right from Iteration 1, since the systems need not have a very big use case diagram, and Iterations needed more granularity when doing those.
+
+Our solution is to make sepparate Use Case diagrams for each system (even if it is the same use case). That way, it will be easy to trace what is going to be done in each system.
 
 
