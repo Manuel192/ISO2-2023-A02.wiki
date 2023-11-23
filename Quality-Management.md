@@ -6,6 +6,7 @@ In this section we identify Quality Characteristics.
 
 - [Non-repudation](#non-repudation)
 - [Fault-tolerance](#fault-tolerance)
+- [Adaptability](#adaptability)
 
 ## NON-REPUDIATION 
 
