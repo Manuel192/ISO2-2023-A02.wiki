@@ -1,4 +1,4 @@
-# What is this about?
+# What is this section for?
 
 This page is about Iteration 3. It will be covering all the disciplines related to UPD
 
