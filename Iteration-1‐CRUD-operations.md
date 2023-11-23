@@ -1,4 +1,4 @@
-## What is it about?
+## What is this section for?
 
 This page is about iteration 1, which will consist of developing FR1 and UC1 (Add, delete, edit, display and plan an event). This FR1 is part of the organizer and server modules.
 
