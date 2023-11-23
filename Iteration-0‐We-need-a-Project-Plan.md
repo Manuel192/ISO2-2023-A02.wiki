@@ -1,4 +1,4 @@
-## What is this about?
+## What is this section for?
 
 This page is dedicated to advancements made on the Iteration 0 on the "Attendance" Project. This Iteration is related to the Inception Phase of the Software Development Methodology UDP (Unified Development Process), consisting on defining the System's life cycle goals, that is, a Project Plan.
 
