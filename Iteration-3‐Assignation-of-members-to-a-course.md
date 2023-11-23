@@ -6,6 +6,7 @@ This page is about Iteration 3. It will be covering all the disciplines related 
 
 * [Requirements](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course#requirements)
 * [Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course#analysis)
+* [Design](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course#design)
 * [Implementation](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course#implementation)
 * [Testing](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course#testing)
 
@@ -20,6 +21,9 @@ Done by: Group B
 ![Static Analysis Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/8970345b-7c08-40ad-ad3a-11cfb27a703b)
 
 # Design
+Done by Group C
+
+![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
 
 # Implementation
 
