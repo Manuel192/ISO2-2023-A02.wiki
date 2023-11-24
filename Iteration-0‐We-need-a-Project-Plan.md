@@ -24,7 +24,7 @@ Before extracting any valuable requirements from the project instructions, we ne
 
 We defined up to 4 kinds of users for the application:
 
->- Teachers
+>- Event Organizers
 >- Attendees
 >- Administrative Staff
 >- Server
