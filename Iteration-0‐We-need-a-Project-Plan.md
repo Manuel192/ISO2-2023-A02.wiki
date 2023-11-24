@@ -18,50 +18,111 @@ This page is dedicated to advancements made on the Iteration 0 on the "Attendanc
 
 * [ Project Calendar](#Project-Calendar)
 
-## The need for an approach
+* [ Assumptions Made ](#Assumptions-Made)
+
+## 1. The need for an approach
 
 Before extracting any valuable requirements from the project instructions, we need a way to organize the structure of the system (Or how some team members like to call it, the "Puzzle made of Puzzles").
 
-We defined up to 4 kinds of users for the application:
+We defined up to 3 kinds of systems for the application:
 
 >- Event Organizers
 >- Attendees
->- Administrative Staff
->- Server
+>- Administrative Staff (managers)
+>- Server system.
 
-Each of this, following the MVC approach, corresponds to different views. The team decided each of these will correspond to a single system.
-
-Our approach defines a system as a set of modules. That is, each system will have many modules inside it, each of which satisfy certain needs relevant for every type of user. We find three different modules for our project:
+Each system will have one or many modules inside it, each of which satisfy certain needs relevant for every type of user. We find three different modules for our project:
 
 >- Organizer: Defines the capability of organizing events and configuring them.
 >- Attendee: Defines the capability of interacting with existing events.
 >- Manager: Defines the capability of organizing members of the Educative community and generate general activity reports.
 
-## Let in the Requirements!
+## 2. Let in the Requirements!
 
-Once our approach is defined, we can identify the different requirements the system must satisfy.
-A total of 16 Functional Requirements have been identified:
+Once our approach is defined, we can identify the different requirements the systems must satisfy.  
+The numbering of the requirements 
 
->- FR.1- Add – Delete – Edit – Display – Plan an event.
->- FR.2- Collect attendance to an event.
->- FR.3- Generate certificates of attendance.
->- FR.4- Create Event Quality surveys.
->- FR.5- Manage organizer queries.
->- FR.6- Consult event in the attendee's calendar.
->- FR.7- Add event to the attendee's calendar.
->- FR.8- Register Attendance for an event.
->- FR.9- Evaluate event.
->- FR.10- Request attendance certificate for an event.
->- FR.11- Request an attendance certificate for attending a set of events.
->- FR.12- Manage atendee queries.
->- FR.13- Assign member of the educative community to a course.
->- FR.14- Generate reports of organizational activity.
->- FR.15- Generate reports on the attendance activity.
->- FR.16- Generate reports on the results of quality.
+### 2.1 Organizer System:
+>- ORG.FR.1- Add – Delete – Edit – Display – Plan an event.
+>- ORG.FR.2- Collect attendance to an event.
+>- ORG.FR.3- Generate certificates of attendance.
+>- ORG.FR.4- Create Event Quality surveys.
+>- ORG.FR.5- Manage organizer queries.
+>- ORG.FR.6- Consult event in the attendee's calendar.
+>- ORG.FR.7- Add event to the attendee's calendar.
+>- ORG.FR.8- Register Attendance for an event.
+>- ORG.FR.9- Evaluate event.
+>- ORG.FR.10- Request attendance certificate for an event.
+>- ORG.FR.11- Request an attendance certificate for attending a set of events.
+>- ORG.FR.12- Perform atendee queries.
+
+### 2.2 Attendee System:
+
+>- ATT.FR.6- Consult event in the attendee's calendar.
+>- ATT.FR.7- Add event to the attendee's calendar.
+>- ATT.FR.8- Register Attendance for an event.
+>- ATT.FR.9- Evaluate event.
+>- ATT.FR.10- Request attendance certificate for an event.
+>- ATT.FR.11- Request an attendance certificate for attending a set of events.
+>- ATT.FR.12- Perform atendee queries.
+
+### 2.3 Manager System:
+
+>- MAN.FR.6- Consult event in the attendee's calendar.
+>- MAN.FR.7- Add event to the attendee's calendar.
+>- MAN.FR.8- Register Attendance for an event.
+>- MAN.FR.9- Evaluate event.
+>- MAN.FR.10- Request attendance certificate for an event.
+>- MAN.FR.11- Request an attendance certificate for attending a set of events.
+>- MAN.FR.12- Perform atendee queries.
+>- MAN.FR 13- Assign student of the educative community to a course.
+>- MAN.FR.14- Assign teacher to a course.
+>- MAN.FR.15- Generate reports of organizational activity.
+>- MAN.FR.16- Generate reports on the attendance activity.
+>- MAN.FR.17- Generate reports on the results of quality.
+
+
+### 2.4 Server System:
+>- SERV.FR.1- Add – Delete – Edit – Display – Plan an event.
+>- SERV.FR.2- Collect attendance to an event.
+>- SERV.FR.3- Generate certificates of attendance.
+>- SERV.FR.4- Create Event Quality surveys.
+>- SERV.FR.5- Manage organizer queries.
+>- SERV.FR.6- Consult event in the attendee's calendar.
+>- SERV.FR.7- Add event to the attendee's calendar.
+>- SERV.FR.8- Register Attendance for an event.
+>- SERV.FR.9- Evaluate event.
+>- SERV.FR.10- Request attendance certificate for an event.
+>- SERV.FR.11- Request an attendance certificate for attending a set of events.
+>- SERV.FR.12- Manage atendee queries.
+>- SERV.FR.13- Assign student of the educative community to a course.
+>- SERV.FR.14- Assign teacher to a course.
+>- SERV.FR.15- Generate reports of organizational activity.
+>- SERV.FR.16- Generate reports on the attendance activity.
+>- SERV.FR.17- Generate reports on the results of quality.
+
+
 
 ## Let in the Use Cases!
 
-Using the mapping technique 1:1, we will map each of these requirements to a single Use Case with the same number (E.g. FR.1--> Use Case 1).
+First we need to define our use cases:
+
+>- UC.1- (ORG.FR.1 and SER.FR.1)- Add – Delete – Edit – Display – Plan an event.
+>- UC.2- (ORG.FR.2 and SER.FR.2)- Collect attendance to an event.
+>- UC.3- (ORG.FR.3 and SER.FR.3)- Generate certificates of attendance.
+>- UC.4- (ORG.FR.4 and SER.FR.4)- Create Event Quality surveys.
+>- UC.5- (ORG.FR.5 and SER.FR.5)- Manage organizer queries.
+>- UC.6- (ORG.FR.6, ATT.FR.6, MAN.FR.6, and SER.FR.6)- Consult event in the attendee's calendar.
+>- UC.7- (ORG.FR.7, ATT.FR.7, MAN.FR.7, and SER.FR.7)- Add event to the attendee's calendar.
+>- UC.8- (ORG.FR.8, ATT.FR.8, MAN.FR.8, and SER.FR.8)- Register Attendance for an event.
+>- UC.9- (ORG.FR.9, ATT.FR.9, MAN.FR.9, and SER.FR.9)- Evaluate event.
+>- UC.10- (ORG.FR.10, ATT.FR.10, MAN.FR.10, and SER.FR.10)- Request attendance certificate for an event.
+>- UC.11- (ORG.FR.11, ATT.FR.11, MAN.FR.11, and SER.FR.11)- Request an attendance certificate for attending a set of events.
+>- UC.12- (ORG.FR.12, ATT.FR.12, MAN.FR.12, and SER.FR.12)- Manage atendee queries.
+>- UC.13- (MAN.FR.13 & MAN.FR.14 and SER.FR.13 & SER.FR.14)- Assign member of the educative community or teacher to a course.
+>- UC.14- (MAN.FR.15 and SER.FR.15)- Generate reports of organizational activity.
+>- UC.15- (MAN.FR.16 and SER.FR.16)- Generate reports on the attendance activity.
+>- UC.16- (MAN.FR.17 and SER.FR.17)- Generate reports on the results of quality.
 
 ## Simply Prioritize
 
@@ -70,23 +131,59 @@ In order to tackle critical functions first, a risk analysis has been made and d
 >- Priority 1: UC.1
 >- Priority 2: UC.2 and UC.13
 >- Priority 3: UC.8
->- Priority 4: UC.4
+>- Priority 4: UC.7
 >- Priority 5: UC.3, UC.4, UC.6 and UC.9
 >- Priority 6: UC.5, UC.10 and UC.11
 >- Priority 7: UC.12, UC.14, UC.15, UC.16
 
+## Use cases diagrams
+
+### Organizer system
+
+-> foto del diagrama
+
+### Attendee system
+
+-> foto del diagrama
+
+### Manager system
+
+-> foto del diagrama
+
+### Server system
+
+-> foto del diagrama
+
 ## Estimated Efforts
 
 The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File, which can be downloaded by clicking [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401398/Requirements.IT0.xlsx).
-As it can be seen on the File, the total estimated effort for the project is 74 working days.
+As it can be seen on the File, the total estimated effort for the project is 78 working days.
 
 ## Project Cost
 
-The team has estimated the cost of the project, which is the sum of the costs of each of the Use Cases plus some additional costs, such as the cost per desk, the cost per building and the fixed costs for the Inception and Transition phases. The cost of each Use Case is the product of the estimated effort and the cost per hour of each team member.
+The estimation of the cost of the project is based on the hours planned for each disciple and the cost per hour:  
 
-The final cost of the project can be seen on the Requirements File: 48150€.
+>- Requirement Managers: 100 €/hour
+>- Analyst: 90 €/hour
+>- Designer: 60 €/hour
+>- Implementer: 30 €/hour
+>- Tester: 20 €/hour
+
+We have additional costs, such as the cost per desk, the cost per building and the fixed costs for the Inception and Transition phases. We have assume that all of these costs will be 2500€ per month and we spend 3 months in total.
+
+-> foto de la tabla de costes
 
 ## Project Calendar
-The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of February and ends on February the 22nd.
+The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of November and ends on January the 30th.
+
+-> foto del calendario
+
+-> podriamos añadir un calendario con iteraciones
 
 As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401400/Project.Calendar.xlsx)
+
+## Assumtions made
+
+* One of the assumptions we made is make the teams multidisciplinary, because the efforts we calculated for each disciplines are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
+
+* We also mapped 2 functional requirements (FR.13 & FR.14) into one use case (UC.13) because they are very similar and we think it is better to have one use case for both of them.
