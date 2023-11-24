@@ -122,10 +122,8 @@ One example of the branching name is the following:
 ORG-main --> ORG-feature, ORG-development, ORG-release, ORG-hotfix
 ```
 
-
-##### NOTE
-
-In [Emergency meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#emergency-meeting-1), we changed our initial approach to the branches, after the feedback received from our boss. Previously we only had one branch for all the systems but the hierarchy is still the same.
+>[!NOTE]
+>In [Emergency meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#emergency-meeting-1), we changed our initial approach to the branches, after the feedback received from our boss. Previously we only had one branch for all the systems but the hierarchy is still the same.
 
 ## 4. Software Construction Management
 
