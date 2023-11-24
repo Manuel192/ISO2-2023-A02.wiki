@@ -1,6 +1,6 @@
 # What is this section for?
 
-In this section we identify Quality Characteristics.
+In this section we identify some standard software Quality Characteristics from a Software Quality Model (In this case, ISO/IEC 25010) and analyze the impact it would have on the project development to assure each of these characteristics.
 
 # Index
 
