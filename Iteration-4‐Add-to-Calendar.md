@@ -12,7 +12,11 @@ This page is about Iteration 4, which develops ORG.FR.07, ATT.FR.07, MAN.FR.07 a
 
 # Requirements
 
-There are four systems in which this requirement must be satisfied: the Organizer System, the Attendee System, the Manager System and the Server System. The requirement states that the users of the previously mentioned systems will be capable of adding an existing event to the Event Calendar.
+There are four systems in which this requirement must be satisfied: the Organizer System, the Attendee System, the Manager System and the Server System. The requirement states that the users of the previously mentioned systems will be capable of adding an existing event to the Event Calendar. We will need to:
+
+* Implement a calendar UI system.
+* Make a new database entry for calendars.
+* Modularize with a Calendar data structure.
 
 # Analysis
 
