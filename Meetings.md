@@ -8,6 +8,7 @@ On the following sections, we will be updating information about the meetings he
 * [Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-2)
 * [Meeting 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-3)
 * [Meeting 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#meeting-4)
+* [Emergency Meeting 1](#emergency-meeting-1)
 
 # Meeting 1
 
@@ -254,6 +255,14 @@ The team will be working on foreseeing the impact on the fulfillment of three st
 
 240 minute meeting, whose point is to discuss some issues realized by feedback and their impact to the project plan and organization. As well, we will need to progress on finishing the Inception phase once and for all.
 
+* **Attendance list**
+
+>- Elena Ballesteros Morallón
+>- Helena Neves García
+>- Lucía Martín Serrano
+>- Manuel Perales Briones
+>- Miguel Ángel Ruiz Arreaza
+
 * **Issues**
 
 1. Fix Functional Grouping
@@ -284,5 +293,4 @@ Additionally, a new specific branch for the Documentation of the project will be
 The Use Case Diagrams were wrong right from Iteration 1, since the systems need not have a very big use case diagram, and Iterations needed more granularity when doing those.
 
 Our solution is to make sepparate Use Case diagrams for each system (even if it is the same use case). That way, it will be easy to trace what is going to be done in each system.
-
 
