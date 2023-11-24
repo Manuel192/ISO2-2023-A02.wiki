@@ -1,0 +1,20 @@
+# What is this section for?
+
+This page is about Iteration 4, which develops ORG.FR.07, ATT.FR.07, MAN.FR.07 and SERV.FR.07, all contained in UC7 (Add an Event to the Calendar).
+
+# Index
+
+* [Requirements](#requirements)
+* [Analysis](#analysis)
+* [Implementation](#implementation)
+* [Testing](#testing)
+
+# Requirements
+
+There are four systems in which this requirement must be satisfied: the Organizer System, the Attendee System, the Manager System and the Server System. The requirement states that the users of the previously mentioned systems will be capable of adding an existing event to the Event Calendar.
+
+# Analysis
+
+# Implementation
+
+# Testing
