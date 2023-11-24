@@ -14,6 +14,8 @@ This page is dedicated to advancements made on the Iteration 0 on the "Attendanc
 
 * [ Estimated Efforts](#Estimated-Efforts)
 
+* [ UDP Distribution ](#UDP-Distribution)
+
 * [ Project Cost](#Project-Cost)
 
 * [ Project Calendar](#Project-Calendar)
