@@ -272,15 +272,17 @@ The team will be working on foreseeing the impact on the fulfillment of three st
 
 ### 1. Fix Functional Grouping
 
-The team realized that the aim of functional grouping was to simplify calculi on effort weights, but the team also applied it to group requirements of different systems into a common functional requirement, which is not correct since functional requirements must be distinguished by system.
+The team realized that the aim of functional grouping was to simplify calculi on effort weights, but the team also applied it to group requirements of different systems into a common functional requirement, which is not correct since functional requirements must be distinguished by the system.
 
 Our solution is to change the names of the requirements by adding a prefix (ORG for Organizer, ATT for Attendee, MAN for Manager and SERV for Server), and then grouping it by Use Cases.
 
 ### 2. Traceability in Iterations
 
 Our current organization does not provide real traceability of the contributions made to each system, the only name of the iteration does not provide enough information about the systems which are going to see an increment.
+Previous plannification representation:
+![Wrong_plannification](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/f93c2645-b8a1-44fd-87ca-b75fa0d42c5e)
 
-The solution proposed includes changes on the plannification representation: The names of the affected systems will be written alongside the iteration number. Moreover, we have added a distinct red border indicating in which days a iteration would be finished and another calendar was made to show this.
+The solution proposed includes changes on the plannification representation: The names of the affected systems will be written alongside the iteration number. Moreover, we have added a distinct red border indicating on which days an iteration would be finished and another calendar was made to show this.
 
 ### 3. Branching readjustment
 
