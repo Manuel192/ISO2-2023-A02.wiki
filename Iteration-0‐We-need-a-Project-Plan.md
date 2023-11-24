@@ -159,7 +159,20 @@ In order to tackle critical functions first, a risk analysis has been made and d
 
 The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File, which can be downloaded by clicking [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461799/Requirements.IT0.xlsx).
 
-As it can be seen on the File, the total estimated effort for the project is 78 working days.
+A summary of the table can be seen here: 
+![TABLE](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/6e9cdc9f-4ad4-4773-965e-3492f6128667)
+
+The total estimated effort for the project is 729 working hours.
+
+## UDP Distribution
+
+We have determined which iterations belong to each cycle of UDP. The inception phase corresponds to Iteration 0 where we defined the life cycle goals and establish the plannification. In the elaboration phase, we determined the system architecture baseline iterations: 1,2,3 and 4 we cover at least one functionality of each system. In the construction phase, we included the iterations that correspond to the initial working capability from 5 to 16. And in transition phase, we included one last iteration for product delivery It17.
+ 
+| INCEPTION | ELABORATION | CONSTRUCTION | TRANSITION |
+| --- | --- | --- | --- |
+| It0 | It1, It2, It3, It4 | It5, It6, It7, It8, It9, It10, It11, It12, It13, It14, It15, It16 | It17 |
+
+
 
 ## Project Cost
 
@@ -180,13 +193,18 @@ The Project Calendar is the result of putting down the estimated effort for each
 
 ![calendar](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/1abf4c70-6546-4e38-aa4e-fe42883a892b)
 
--> podriamos añadir un calendario con iteraciones
+Here's another calendar with just the beginning and the end of each iteration
+![november](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/d5fbcd97-119e-4c0c-b7e2-d03cf14ba0bd)
+![december](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/60263706-5691-4750-8ee9-fc4d3dd6f341)
+![january](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/3ec25461-3a83-439e-a9f6-6eca93a46b4c)
+![february](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/1007d061-afc1-4d9b-8690-9b8d1950497b)
+
 
 As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461804/ISoII_Theoretical_Distribution.xlsx).
 
 
 ## Assumtions made
 
-* One of the assumptions we made is make the teams multidisciplinary, because the efforts we calculated for each disciplines are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
+* One of the assumptions we made is to make the teams multidisciplinary, because the efforts we calculated for each disciplines are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
 
 * We also mapped 2 functional requirements (FR.13 & FR.14) into one use case (UC.13) because they are very similar and we think it is better to have one use case for both of them.
