@@ -13,7 +13,7 @@ This page is about Iteration 3. It will be covering all the disciplines related 
 # Requirements
 
 Done by: Group B
-The main requirement for this iteration corresponds to MNGR.FR01 and SRV.FR13: Assigning a member of the educative community to a course. The user will do the whole operation by means of a User Interface, and the server will do the corresponding processes after sending a feedback message.
+The main requirement for this iteration corresponds to MNGR.FR13 and SRV.FR13: Assigning a member of the educative community to a course. The user will do the whole operation by means of a User Interface, and the server will do the corresponding processes after sending a feedback message.
 
 # Analysis
 Done by: Group B
