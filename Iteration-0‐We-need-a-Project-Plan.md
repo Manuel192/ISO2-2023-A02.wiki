@@ -140,23 +140,25 @@ In order to tackle critical functions first, a risk analysis has been made and d
 
 ### Organizer system
 
--> foto del diagrama
+![UseCase_Organizer](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/888ac462-37c6-401a-a06c-e4dc5ed71046)
+
 
 ### Attendee system
 
--> foto del diagrama
+![UseCase_Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/0f212f6b-a2c4-4ce7-9536-00760aeeee88)
 
 ### Manager system
 
--> foto del diagrama
+![UC_Managing](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/48747d00-724d-4d54-8e53-165446044423)
 
 ### Server system
 
--> foto del diagrama
+![It0-Server](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/4352bcd3-7318-45a8-af54-84a20fe4f7d0)
 
 ## Estimated Efforts
 
-The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File, which can be downloaded by clicking [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401398/Requirements.IT0.xlsx).
+The team has estimated the efforts for each of the Use Cases. The estimated efforts are measured in hours can be seen in the Requirements File, which can be downloaded by clicking [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461799/Requirements.IT0.xlsx).
+
 As it can be seen on the File, the total estimated effort for the project is 78 working days.
 
 ## Project Cost
@@ -171,16 +173,17 @@ The estimation of the cost of the project is based on the hours planned for each
 
 We have additional costs, such as the cost per desk, the cost per building and the fixed costs for the Inception and Transition phases. We have assume that all of these costs will be 2500€ per month and we spend 3 months in total.
 
--> foto de la tabla de costes
+![Cost](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/8efe9c22-72e7-4079-b27e-021c55798ec2)
 
 ## Project Calendar
 The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of November and ends on January the 30th.
 
--> foto del calendario
+![calendar](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/1abf4c70-6546-4e38-aa4e-fe42883a892b)
 
 -> podriamos añadir un calendario con iteraciones
 
-As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13401400/Project.Calendar.xlsx)
+As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461804/ISoII_Theoretical_Distribution.xlsx).
+
 
 ## Assumtions made
 
