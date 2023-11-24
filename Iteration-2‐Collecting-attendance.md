@@ -1,6 +1,6 @@
 ## What is this section for?
 
-This page is about iteration 2, which will consist of developing FR2 and UC2 (Collect attendance from an specific event). This FR2 is part of the organizer and server modules.
+This page is about iteration 2, which will consist of developing ORG.FR.02 and SERV.FR.02, which are contained in the use case UC2 (Collect attendance from an specific event).
 
 
 ## Index
