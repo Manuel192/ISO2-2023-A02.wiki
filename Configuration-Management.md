@@ -118,9 +118,8 @@ The team will use the following branches, taking into account that we have 4 dif
 * **System-Hotfix branches**: Used for fixing bugs in the main branch. After they are all done, they will be merged into the main branch.
 
 One example of the branching name is the following:
-```  
-ORG-main --> ORG-feature, ORG-development, ORG-release, ORG-hotfix
-```
+
+![branches](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/55d9d1ba-c967-47ef-8227-693144a1b176)
 
 >[!NOTE]
 >In [Emergency meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings#emergency-meeting-1), we changed our initial approach to the branches, after the feedback received from our boss. Previously we only had one branch for all the systems but the hierarchy is still the same.
