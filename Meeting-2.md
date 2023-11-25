@@ -48,9 +48,9 @@ According to progress made at the meeting, the leader assigned the following tas
 
 Each working subgroup will be assigned a set of Use Cases to make the distribution of the efforts of the Use Cases:
 
-* [**Group A**](#12-team-organization): Use cases ranging from 1 to 5.
-* [**Group B**](#12-team-organization): Use cases ranging from 6 to 10.
-* [**Group C**](#12-team-organization): Use cases ranging from 11 to 17.
+* [**Group A**](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-1#2-team-organization): Use cases ranging from 1 to 5.
+* [**Group B**](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-1#2-team-organization): Use cases ranging from 6 to 10.
+* [**Group C**](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-1#2-team-organization): Use cases ranging from 11 to 17.
 
 2. Visual Paradigm issue solving
 
