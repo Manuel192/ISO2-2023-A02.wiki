@@ -112,10 +112,16 @@ The **X** is increased when we finish a cycle, the **Y** is incremented when we 
 The team will use the following branches, taking into account that we have 4 different systems (Organizer, Attendee, Manager and Server). The naming of each system is formed by taking the first three letters of each name. We have a branch for each system, inside of them we include the following branches:[^1](#note)
 
 * **System-Main**: This branch will contain the latest stable version of the system. It will be updated with every approved pull-request from the release branch.
+
 * **System-Development**: This branch contains advancements in the development of the project features.
+
 * **System-Feature-N branches**: These branches will be created for every feature to be implemented. There will be a branch for every iteration, where N it's the number of the iteration. 
+
 * **System-Release branches**: These branches will be created for pre-release bugfixes, in the testing phase. After they are all done, they will be merged into the main branch. We will make another release branch when all the current ones are being used.
+
 * **System-Hotfix branches**: Used for fixing bugs in the main branch. After they are all done, they will be merged into the main branch.
+
+* **Documentation**: This branch exists apart from the other ones. All the documentation of the project (Diagram Images and the final VPP Project Snapshot) Will be contained here
 
 One example of the branching name is the following:
 
