@@ -4,8 +4,10 @@ In the following sections, we will be updating information about the meetings he
 
 # Meetings held
 
-* [Meeting 1](Meeting-1.md)
-* [Meeting 2](Meeting-2.md)
-* [Meeting 3](Meeting-3.md)
-* [Meeting 4](Meeting-4.md)
-* [Emergency Meeting 1](Meeting-Emergency-1.md)
+* [Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-1)
+* [Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-2)
+* [Meeting 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-3)
+* [Meeting 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-4)
+* [Meeting 5](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-5)
+* [Emergency Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-1)
+
