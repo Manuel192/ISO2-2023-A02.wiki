@@ -13,7 +13,7 @@ Your Hub for all things A02-Project! A project made for the University of Castil
 * [Iteration 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-4%E2%80%90Add-to-Calendar)
 * [Configuration Management](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Configuration-Management)
 
-## Authors
+## Who are we?
 
 We are team 02 from the subject Software Engineering 2 (Escuela Superior de Informática), a team composed by 7 people:
 
