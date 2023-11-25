@@ -30,7 +30,7 @@ After some discussion about some change proposals about the organization of the 
 
 ## Documentation of the project
 
-As stated in the [Configuration Management Plan](Configuration-management.md), we will have a specific **Documentation** branch after Monday, 27th of November, which will exist for tracing the project's progress. Commits on this branch will only contain screenshots of the created diagrams in the platform [Visual Paradigm](https://www.visual-paradigm.com/). Adittionally, **the final snapshot of the Visual Paradigm project will be uploaded as the last commit to this branch**.
+As stated in the [Configuration Management Plan](Configuration-Management.md), we will have a specific **Documentation** branch after Monday, 27th of November, which will exist for tracing the project's progress. Commits on this branch will only contain screenshots of the created diagrams in the platform [Visual Paradigm](https://www.visual-paradigm.com/). Adittionally, **the final snapshot of the Visual Paradigm project will be uploaded as the last commit to this branch**.
 
 # Decisions Taken
 
