@@ -15,6 +15,8 @@ Your Hub for all things A02-Project! A project made for the University of Castil
 
 ## Authors
 
+We are team 02 from the subject Software Engineering 2 (Escuela Superior de Informática), a team composed by 7 people:
+
 * Lucía Martín Serrano
 * Miguel Ángel Ruiz Arreaza
 * Elena Ballesteros Morallón
