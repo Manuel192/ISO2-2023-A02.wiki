@@ -1,3 +1,6 @@
+
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/0d0c5400-7f6e-42d4-a987-d80cb73707cd)
+
 # Purpose
 
 240-minute meeting, whose point is to discuss some issues realized by our boss' feedback and their impact on the project plan and organization. As well, we will need to progress on finishing the Inception phase once and for all.
