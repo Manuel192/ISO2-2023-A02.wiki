@@ -1,3 +1,4 @@
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/91a3a8ba-3b06-45cc-8fbf-cce5748e8297)
 # Purpose
 
 120-minute meeting, held on Saturday, November 18th at 4.00 PM, along with an additional 90-minute extra-meeting held on Thursday, November 16th, at 11.00 AM, with only a few members of the team to prepare before Saturday's meeting. The main purpose of the meeting is to finish the project plan (with everything related to it) and start working on the first iteration.
