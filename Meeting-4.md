@@ -40,7 +40,7 @@ As Iteration 1 was being executed throughout the week, some of our members notic
 
 The team discussed the set of requirements that would be needed to produce the first version of the project. The conclusion was that the first version would be composed of Use Cases 1 to 4 since they provide functionality to every module of the project. Dedicating the rest to Construction. More details on the [Section for Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0-We-need-a-Project-Plan).
 
-## Tasks for the next meeting
+# Tasks for the next meeting
 
 1. Weekly Task Distribution
 
