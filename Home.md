@@ -11,3 +11,13 @@ Your Hub for all things A02-Project! A project made for the University of Castil
 * [Iteration 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course)
 * [Iteration 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-4%E2%80%90Add-to-Calendar)
 * [Configuration Management](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Configuration-Management)
+
+## Authors
+
+* Lucía Martín Serrano
+* Miguel Ángel Ruiz Arreaza
+* Elena Ballesteros Morallón
+* Helena Neves García
+* Dilan Kubay
+* Aymina Yilik
+* Manuel Perales Briones
