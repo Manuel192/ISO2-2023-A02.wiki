@@ -12,14 +12,14 @@ The members **Helena Neves García**, **Dilan Kubay** and **Aymina Yilik** could
 
 # Accomplishments
 
-1. Wiki Rearrangement
+## Wiki Rearrangement
 
 After some discussion about some change proposals about the organization of the Wiki and them being approved by the CCB, some quality-of-life rearrangements have been made:
 
 * More screenshots have been added to the Wiki, concretely on [Iteration 0](Iteration-0-We-Need-a-Project-Plan.md) and on the [Main Page](Home.md)
 * Now each meeting will have its own page, but they will be able to be accessed using the new [Meeting Index Page](Meeting-Index.md)
 
-2. Issue Solving Deadline
+## Issue Solving Deadline
 
 [Emergency Meeting 1](Meeting-Emergency-1.md) raised some issues for which we proposed solutions. Now, we have made a time estimation for bringing those solutions to the project: 
 
@@ -28,7 +28,7 @@ After some discussion about some change proposals about the organization of the 
 * Changes to branching will take place before Tuesday, November the 28th. The date was chosen because it fits with the end of Iteration 2 and the completion of the implementation of Iteration 3, ideal to make a change of this scale.
 
 
-3. Documentation of the project
+## Documentation of the project
 
 As stated in the [Configuration Management Plan](Configuration-management.md), we will have a specific **Documentation** branch after Monday, 27th of November, which will exist for tracing the project's progress. Commits on this branch will only contain screenshots of the created diagrams in the platform [Visual Paradigm](https://www.visual-paradigm.com/). Adittionally, **the final snapshot of the Visual Paradigm project will be uploaded as the last commit to this branch**.
 
