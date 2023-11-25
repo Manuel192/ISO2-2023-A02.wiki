@@ -1,3 +1,6 @@
+
+![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/608bd907-2074-4706-ba87-7331f5d8acbb)
+
 ## What is this section for?
 
 This section has the goal of informing about the plan, procedures, and the rest of the things about the project related to Configuration Management.
