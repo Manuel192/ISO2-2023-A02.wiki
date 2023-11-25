@@ -1,3 +1,4 @@
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/91a3a8ba-3b06-45cc-8fbf-cce5748e8297)
 # Purpose
 
 160-minute meeting held on November 4th, 4.00 PM. Now that the subteams are organized and some additional skills have been gained in class during the sessions dedicated to the theoretical work, the team is now ready to accept its first task: creating the project plan.
