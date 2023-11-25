@@ -1,3 +1,6 @@
+
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/91a3a8ba-3b06-45cc-8fbf-cce5748e8297)
+
 # Purpose
 
 130-minute meeting held on Saturday, the 21st of October, 4:00 PM. It is a first-contact meeting to organize our working methodology and the team organization, as well as to see together the instructions given for the project by the UCLM.
