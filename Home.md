@@ -1,6 +1,7 @@
 # Welcome to the ISO2-A02 Lab project wiki!
 
 Your Hub for all things A02-Project! A project made for the University of Castilla-La Mancha (UCLM).
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/d2019ed8-a553-401a-932d-c54d8ea57c93)
 
 ## What to see here
 
