@@ -4,8 +4,10 @@ Your Hub for all things A02-Project! A project made for the University of Castil
 
 ## What to see here
 
-* [Our Meetings](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meetings)
+* [Our Meetings](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Index)
 * [Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0%E2%80%90We-need-a-Project-Plan)
 * [Iteration 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations)
 * [Iteration 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-2%E2%80%90Collecting-attendance)
+* [Iteration 3](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-3%E2%80%90Assignation-of-members-to-a-course)
+* [Iteration 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-4%E2%80%90Add-to-Calendar)
 * [Configuration Management](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Configuration-Management)
