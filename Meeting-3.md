@@ -43,6 +43,6 @@ As the person with the most authority in the project, Manuel Perales Briones was
 
 We decided to follow the standard Git Flow for the Project. Having 5 different Branches: Develop, Feature, Release, Hotfix and Master.
 
-# Tasks for the next meeting**
+# Tasks for the next meeting
 
 All working subgroups need to collaborate to produce an ultimate Task distribution for the project plan. 
