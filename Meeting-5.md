@@ -38,7 +38,7 @@ Here is a summary of the decisions taken in this meeting:
 
 * The branching architecture discussed on [Emergency Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-1) will take place on Monday, November the 27th.
 
-> [!EDIT]
+> [EDIT]
 > As the project manager was not available on the day of the branch redistribution, the authority was passed on to **Lucía Martín Serrano**, who will make the changes.
 
 * Now, each meeting will have its own page, with the consequential content changes.
