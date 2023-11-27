@@ -1,4 +1,3 @@
-![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/91a3a8ba-3b06-45cc-8fbf-cce5748e8297)
 # Purpose
 90 minute meeting, held at 4.00 PM, Saturday November 25th, with the aim of discussing when are changes to the project regarding the issues discussed on [Emergency Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-1) taking place, as well as discussing the role of the *Documentation* branch.
 
