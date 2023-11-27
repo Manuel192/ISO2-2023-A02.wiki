@@ -1,6 +1,4 @@
-
-![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/f82f3106-cac8-4d77-8595-e3a43ddeec8f)
-
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/0bf210a8-2edf-4b2b-a336-2ea9f43b325a)
 
 ## What is this section for?
 
