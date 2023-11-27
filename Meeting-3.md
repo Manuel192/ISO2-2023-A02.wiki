@@ -1,4 +1,3 @@
-![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/91a3a8ba-3b06-45cc-8fbf-cce5748e8297)
 # Purpose
 
 170-minute meeting, held on Saturday, November 11th at 3.30 PM. The main purpose of the meeting is to make the biggest effort possible to finally produce the project plan.
