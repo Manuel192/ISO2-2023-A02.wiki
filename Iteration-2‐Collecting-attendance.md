@@ -38,3 +38,5 @@ Done by Lucia and Elena
 
 
 ## Testing
+
+JUnit was used for the testing, reaching the Decision Level Coverage.
