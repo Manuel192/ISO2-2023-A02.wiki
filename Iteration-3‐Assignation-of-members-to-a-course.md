@@ -26,5 +26,8 @@ Done by Group C
 ![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
 
 # Implementation
+Done by Group C
+
+Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project.
 
 # Testing
