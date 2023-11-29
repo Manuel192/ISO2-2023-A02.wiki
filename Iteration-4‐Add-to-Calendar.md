@@ -20,6 +20,9 @@ There are four systems in which this requirement must be satisfied: the Organize
 
 # Analysis
 
+Made by Miguel Ángel & Manuel
+![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/f0b1744d-cb51-452e-8bdf-c816ea51d7e8)
+
 # Design
 
 # Implementation
