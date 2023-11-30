@@ -12,22 +12,26 @@ This page is about Iteration 3. It will be covering all the disciplines related 
 
 # Requirements
 
-Done by: Group B
-The main requirement for this iteration corresponds to MNGR.FR13 and SRV.FR13: Assigning a member of the educative community to a course. The user will do the whole operation by means of a User Interface, and the server will do the corresponding processes after sending a feedback message.
+Done by Miguel Ángel, Manuel and Dilan.
+
+The main requirement for this iteration corresponds to MNGR.FR13 and SRV.FR13: Assigning a member of the educative community to a course. The user will do the whole operation using a User Interface, and the server will do the corresponding processes after sending a feedback message.
 
 # Analysis
-Done by: Group B
+Done by Miguel Ángel, Manuel and Dilan.
 
 ![Static Analysis Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/8970345b-7c08-40ad-ad3a-11cfb27a703b)
 
 # Design
-Done by Group C
+Done by Helena and Aymina.
 
 ![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
 
 # Implementation
-Done by Group C
+Done by Helena and Aymina.
 
 Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project.
 
 # Testing
+Done by Lucia and Elena.
+
+Not done.
