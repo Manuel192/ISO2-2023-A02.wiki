@@ -42,4 +42,7 @@ Done by Miguel Ángel, Manuel and Dilan.
 Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project. Then, we completed the remaining functionality by ourselves.
 
 ## Testing
+
+Done by Helena and Aymina.  
+
 Not made
