@@ -205,7 +205,7 @@ Here's another calendar with just the beginning and the end of each iteration
 As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461804/ISoII_Theoretical_Distribution.xlsx).
 
 
-## Assumtions made
+## Assumptions made
 
 * One of the assumptions we made is to make the teams multidisciplinary, because the efforts we calculated for each disciplines are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
 
