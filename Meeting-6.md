@@ -13,6 +13,11 @@ The member **Helena Neves García** did not attend the meeting due to being busy
 
 # Issues
 
+1. Use Case Diagram Overcomplexity
+
+Some team members complained the diagram being too much complex for them to handle, which provokes an overload in the effort to understand the important aspects of the project.
+
+For that reason, we decided to erase
 
 
 # Tasks for the next Meeting
