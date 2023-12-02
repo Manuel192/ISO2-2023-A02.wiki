@@ -35,9 +35,10 @@ Being a Development Team of **seven people**, we will organize ourselves into th
 
 The working subgroups were selected considering the variety and working synergies. The organization ended up this way:
 
- * **Group A:** Helena Neves García, Aymina Yilik.
+ * **Group A:** Elena Ballesteros Morallón, Lucía Martín Serrano.
  * **Group B:** Miguel Ángel Ruiz Arreaza, Manuel Perales Briones, Dilan Kubay.
- * **Group C:** Elena Ballesteros Morallón, Lucía Martín Serrano.
+ * **Group C:** Helena Neves García, Aymina Yilik.
+
 
 
 ## 3. Requirements Overview
