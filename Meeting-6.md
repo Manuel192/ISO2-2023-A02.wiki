@@ -23,7 +23,7 @@ For that reason, we decided to erase every complex mechanism added to these diag
 
 Many interactions and design decisions involve the use of a class Member or User. The doubt of the system's security regarding authentication arised on the meeting discussion, And we ended up reaching the conclusion of the project needing an authentication service.
 
-Luckily, we have faced these kind of problems beforehand, and we will reuse the classes concerning the login service from an External Project. The use of this module can be seen from Iteration 4 onwards. This change will be notified on [Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0%E2%80%90We-need-a-Project-Plan)
+Luckily, we have faced these kind of problems beforehand, and we will reuse the classes concerning the login service from an External Project. The use of this module can be seen from Iteration 4 onwards. This change will be notified on [Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0%E2%80%90We-need-a-Project-Plan).
 
 3. Utility Module addition
 
