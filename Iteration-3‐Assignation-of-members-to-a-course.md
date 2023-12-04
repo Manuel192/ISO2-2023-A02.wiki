@@ -24,6 +24,19 @@ Done by Miguel Ángel, Manuel and Dilan.
 # Design
 Done by Helena and Aymina.
 
+| Class | Version |
+| ----- | ------- |
+| UI_AssignToCourse | 0.1.0 |
+| Control_Assignment | 0.1.0 |
+| Course | 0.1.0 |
+| Member | 0.1.0 |
+| Member_Types | 0.1.0 |
+| Assignment_Communicator | 0.1.0 |
+| Server_Assignment_Communicator | 0.1.0 |
+| Assignment | 0.1.0 |
+| Assignment_Server_DAO | 0.1.0 |
+| Broker | 0.2.0 |
+
 ![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
 
 # Implementation
