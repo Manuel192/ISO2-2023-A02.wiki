@@ -31,14 +31,6 @@ The classes are the same in the three client systems as it can be seen below, th
 
 ![It4-Design Class Diagram-Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/efaa5edd-b0de-4321-9cf9-9f8cda77a02f)
 
-### Manager
-
-![It4-Design Class Diagram-Manager](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/5dee53ac-47d7-447e-a23c-5b799a6db999)
-
-### Organizer
-
-![It4-Design Class Diagram-Organizator](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/77a54540-7ab9-4cbf-b11f-efdfc09f4039)
-
 # Implementation
 
 # Testing
