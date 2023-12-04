@@ -32,6 +32,22 @@ Done by Elena and Lucia.
 
 Done by Miguel Ángel, Manuel and Dilan.
 
+CLASSES FOR ORGANIZER & SERVER:
+* Event (v.1.0.0)
+
+CLASSES FOR THE ORGANIZER:
+* UI_DisplayEvents (v.1.0.0)
+* UI_CrudEvent (v.1.0.0)
+* Control_Events (v.1.0.0)
+* Event_Types (v.1.0.0)
+* Event_Client_DAO (v.1.0.0)
+* Event_Client_Communicator (v.1.0.0)
+
+CLASSES FOR THE SERVER:
+* Server_Event_Communicator (v.1.0.0)
+* Event_Server_DAO (v.1.0.0)
+* Broker (v.1.0.0)
+
 The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
 
 ![Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/ba0a4793-be64-4598-90b6-4b6731750d6a)
