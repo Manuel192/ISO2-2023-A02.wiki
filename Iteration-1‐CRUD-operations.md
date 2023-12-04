@@ -32,6 +32,13 @@ Done by Elena and Lucia.
 
 Done by Miguel Ángel, Manuel and Dilan.
 
+The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
+
+![Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/ba0a4793-be64-4598-90b6-4b6731750d6a)
+
+## Implementation
+Done by Miguel Ángel, Manuel and Dilan.
+
 | Class | Version |
 | ----- | ------- |
 | Event | 0.1.0 |
@@ -44,13 +51,6 @@ Done by Miguel Ángel, Manuel and Dilan.
 | Server_Event_Communicator | 0.1.0 |
 | Event_Server_DAO | 0.1.0 |
 | Broker | 0.1.0 |
-
-The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
-
-![Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/ba0a4793-be64-4598-90b6-4b6731750d6a)
-
-## Implementation
-Done by Miguel Ángel, Manuel and Dilan.
 
 Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project. Then, we completed the remaining functionality by ourselves.
 
