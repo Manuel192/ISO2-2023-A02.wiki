@@ -33,6 +33,7 @@ Done by Helena and Aymina.
 Done by Lucia and Elena
 
 | Class | Version |
+| ----- | ------- |
 | Attendance | 0.1.0 |
 | Event | 0.1.0 |
 | UI_CollectAttendance_F2F | 0.1.0 |
