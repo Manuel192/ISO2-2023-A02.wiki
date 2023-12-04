@@ -24,6 +24,11 @@ Done by Miguel Ángel, Manuel and Dilan.
 # Design
 Done by Helena and Aymina.
 
+![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
+
+# Implementation
+Done by Helena and Aymina.
+
 | Class | Version |
 | ----- | ------- |
 | UI_AssignToCourse | 0.1.0 |
@@ -36,11 +41,6 @@ Done by Helena and Aymina.
 | Assignment | 0.1.0 |
 | Assignment_Server_DAO | 0.1.0 |
 | Broker | 0.2.0 |
-
-![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
-
-# Implementation
-Done by Helena and Aymina.
 
 Helped by the use of code Autogeneration, we forward-engineered the diagrams from Visual Paradigm to the Eclipse project.
 
