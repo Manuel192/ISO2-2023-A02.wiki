@@ -32,17 +32,17 @@ Done by Helena and Aymina.
 
 Done by Lucia and Elena
 
-|Class|Version|
-|Attendance|0.1.0|
-|Event|0.1.0|
-|UI_CollectAttendance_F2F|0.1.0|
-|UI_CollectAttendance_Online|0.1.0|
-|Control_Attendance|0.1.0|
-|Attendance_Client_DAO|0.1.0|
-|Client_Attendance_Communicator|0.1.0|
-|Server_Attendance_Communicator|0.1.0|
-|Attendance_Server_DAO|0.1.0|
-|Broker|0.1.0|
+| Class | Version |
+| Attendance | 0.1.0 |
+| Event | 0.1.0 |
+| UI_CollectAttendance_F2F | 0.1.0 |
+| UI_CollectAttendance_Online | 0.1.0 |
+| Control_Attendance | 0.1.0 |
+| Attendance_Client_DAO | 0.1.0 |
+| Client_Attendance_Communicator | 0.1.0 |
+| Server_Attendance_Communicator | 0.1.0 |
+| Attendance_Server_DAO | 0.1.0 |
+| Broker | 0.1.0 |
 
 ![It2-Design](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/70540219-3a8e-4bef-9919-5b6d9170f3a1)
 
