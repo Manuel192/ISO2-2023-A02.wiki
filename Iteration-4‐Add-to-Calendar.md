@@ -26,6 +26,12 @@ Made by Miguel Ángel & Manuel
 # Design
 Done by Lucía and Elena
 
+The classes are the same in the three client systems as it can be seen below, they should be implemented as a module that will be reused.
+
+![It4-Design Class Diagram-Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/efaa5edd-b0de-4321-9cf9-9f8cda77a02f)
+
+# Implementation
+
 | Class | Version |
 | ----- | ------- |
 | UI_AddToCalendar | 0.1.0 |
@@ -37,11 +43,5 @@ Done by Lucía and Elena
 | Server_communicator | 0.1.0 |
 | Calendar_DAO | 0.1.0 |
 | Broker | 0.2.0 |
-
-The classes are the same in the three client systems as it can be seen below, they should be implemented as a module that will be reused.
-
-![It4-Design Class Diagram-Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/efaa5edd-b0de-4321-9cf9-9f8cda77a02f)
-
-# Implementation
 
 # Testing
