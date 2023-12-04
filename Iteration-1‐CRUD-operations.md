@@ -32,21 +32,18 @@ Done by Elena and Lucia.
 
 Done by Miguel Ángel, Manuel and Dilan.
 
-CLASSES FOR ORGANIZER & SERVER:
-* Event (v.1.0.0)
-
-CLASSES FOR THE ORGANIZER:
-* UI_DisplayEvents (v.1.0.0)
-* UI_CrudEvent (v.1.0.0)
-* Control_Events (v.1.0.0)
-* Event_Types (v.1.0.0)
-* Event_Client_DAO (v.1.0.0)
-* Event_Client_Communicator (v.1.0.0)
-
-CLASSES FOR THE SERVER:
-* Server_Event_Communicator (v.1.0.0)
-* Event_Server_DAO (v.1.0.0)
-* Broker (v.1.0.0)
+| Class | Version |
+| ----- | ------- |
+| Event | 0.1.0 |
+| UI_DisplayEvents | 0.1.0 |
+| UI_CrudEvent | 0.1.0 |
+| Control_Events | 0.1.0 |
+| Event_Types | 0.1.0 |
+| Event_Client_DAO | 0.1.0 |
+| Event_Client_Communicator | 0.1.0 |
+| Server_Event_Communicator | 0.1.0 |
+| Event_Server_DAO | 0.1.0 |
+| Broker | 0.1.0 |
 
 The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
 
