@@ -1,6 +1,6 @@
 # What is this section for?
 
-This page is about Iteration 4, which develops ORG.FR.07, ATT.FR.07, MAN.FR.07 and SERV.FR.07, all contained in UC7 (Add an Event to the Calendar).
+This page is about Iteration 4, which develops ATT.FR.07 and SERV.FR.07, all contained in UC7 (Add an Event to the Calendar).
 
 # Index
 
