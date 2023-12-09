@@ -52,6 +52,6 @@ Done by Lucía and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A
 
 # Testing
 
-Done by Helena. ![Static Badge](https://img.shields.io/badge/Group%20A-Testing-purple)
+Done by Helena. ![Static Badge](https://img.shields.io/badge/Group%20C-Testing-purple)
 
 Not done.
