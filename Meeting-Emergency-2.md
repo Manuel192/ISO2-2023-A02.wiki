@@ -8,7 +8,7 @@ Meeting to discuss so far the serious issues that have been hapenning around on 
 
 We have traceability errors on the designs of all iterations. The design class diagrams include other system's classes (which were, in fact, not partitioned on different diagrams). This pattern was applied throughout the whole productive process and led to repeating design mistakes.
 
-The solution for this is to partite the Design Class Diagrams into a diagram per system.
+The solution for this is to partite the Design Class Diagrams into a diagram per system. Finished on the 5th of December.
 
 ## 2. Traceability of the configuration changes
 
