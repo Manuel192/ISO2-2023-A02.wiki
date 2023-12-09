@@ -34,7 +34,12 @@ Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/
 
 The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
 
-![Add, delete, edit, plan   display events - Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/fa8b13e8-8b1c-403a-ad06-08c464d53a0e) (Old version)
+Old version:
+![Add, delete, edit, plan   display events - Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/fa8b13e8-8b1c-403a-ad06-08c464d53a0e)
+
+New version:
+![Add, delete, edit, plan   display events - Client Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/ce5eef7b-2a8d-4feb-85a1-372344aa4b1e)
+![Add, delete, edit, plan   display events - Server Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/64b10cf0-9fa1-4816-9c51-0955fc36732c)
 
 ## Implementation
 Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/badge/Group%20B-Implementation-red)
