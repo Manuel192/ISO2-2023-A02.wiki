@@ -4,7 +4,7 @@
 >- ### [Quality Management][qualityman]
 >- ### [Releases][releases] 
 <details>
-    <summary><h2> Unified software Development Process </h2></summary>
+    <summary><h2> Unified Development Process </h2></summary>
 
 >- ### [Iteration 0‐We need a Project Plan](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-0%E2%80%90We-need-a-Project-Plan)
 >- ### [Iteration 1‐CRUD operations](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Iteration-1%E2%80%90CRUD-operations)
