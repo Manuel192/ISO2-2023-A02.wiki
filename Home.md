@@ -24,3 +24,13 @@ We are team 02 from the subject Software Engineering 2 (Escuela Superior de Info
 * Dilan Kubay
 * Aymina Yilik
 * Manuel Perales Briones
+
+## Tools used
+
+* Visual Paradigm 17.0
+* Microsoft Word
+* Eclipse IDE 2023.9
+* Java 8 
+* Java JDK v17.0.4.
+* Maven 3.8.6
+* JUnit 5.6.0
