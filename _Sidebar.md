@@ -23,6 +23,7 @@
 >- ### [Meeting 4](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-4)
 >- ### [Meeting 5](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-5)
 >- ### [Meeting 6](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-6)
+>- ### [Meeting 7](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-7)
 >- ## Emergency Meetings:
 >- ### [Emergency Meeting 1](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-1)
 >- ### [Emergency Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-2)
