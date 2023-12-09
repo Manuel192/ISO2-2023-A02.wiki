@@ -13,7 +13,7 @@ This page is about iteration 1, which will consist of developing ORG.FR.01 and S
 
 ## Requirements
 
-Done by Elena and Lucia.
+Done by Elena and Lucia. ![Static Badge](https://img.shields.io/badge/Group%20A-Requirements-blue)
 
 This first iteration corresponds to the FR1 and UC1, about managing events.  
 "The organizer would be able to **add**, **edit**, **delete**, and **display** information about their event schedules (classes, labs, tutorials, personalized student attendance, personalized teaching attendance, and exams) and **plan** them.
@@ -24,20 +24,20 @@ To store them we need persistence, so we need a database on the server side.
 
 ## Analysis
 
-Done by Elena and Lucia.
+Done by Elena and Lucia. ![Static Badge](https://img.shields.io/badge/Group%20A-Analysis-green)
 
 ![It1-Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/80e36917-8a4d-438e-a472-6811ecb431b8)
 
 ## Design
 
-Done by Miguel Ángel, Manuel and Dilan.
+Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/badge/Group%20B-Design-yellow)
 
 The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
 
 ![Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/ba0a4793-be64-4598-90b6-4b6731750d6a)
 
 ## Implementation
-Done by Miguel Ángel, Manuel and Dilan.
+Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/badge/Group%20B-Implementation-red)
 
 | Class | Version |
 | ----- | ------- |
@@ -56,6 +56,6 @@ Helped by the use of code Autogeneration, we forward-engineered the diagrams fro
 
 ## Testing
 
-Done by Helena and Aymina.  
+Done by Helena and Aymina.  ![Static Badge](https://img.shields.io/badge/Group%20C-Testing-purple)
 
 Not made
