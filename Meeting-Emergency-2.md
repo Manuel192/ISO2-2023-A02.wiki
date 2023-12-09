@@ -18,6 +18,6 @@ As a solution, we have put the versions of the classes contained in each design 
 
 ## 3. Transition Phase time reduction
 
-We have decided to complete Iteration 4 before beginning the transition phase, in order to leave us some room to improve those aspects of the project that we have not been able to fix before.
+At the beginning, the transition phase was planned to last for 3 weeks but we have decided to complete Iteration 4 before beginning the transition phase, in order to leave us some room to improve those aspects of the project that we have not been able to fix before. This phase will last now for 2 weeks.
 
 
