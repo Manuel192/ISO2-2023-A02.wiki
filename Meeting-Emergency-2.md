@@ -1,6 +1,6 @@
 # Purpose
 
-Meeting to discuss so far the serious issues that have been hapenning around on the project.
+Meeting to discuss so far the serious issues that have been hapenning around on the project, after talking with our boss on the 4th of December.
 
 # Issues and solutions
 
