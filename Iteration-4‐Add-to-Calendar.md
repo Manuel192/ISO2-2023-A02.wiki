@@ -12,6 +12,8 @@ This page is about Iteration 4, which develops ATT.FR.07 and SERV.FR.07, all con
 
 # Requirements
 
+Made by Miguel Ángel and Manuel. ![Static Badge](https://img.shields.io/badge/Group%20B-Requirements-blue)
+
 There are four systems in which this requirement must be satisfied: the Organizer System, the Attendee System, the Manager System and the Server System. The requirement states that the users of the previously mentioned systems will be capable of adding an existing event to the Event Calendar. In case that a fail occurs, an error message will show and the operation will be cancelled. To carry out this use case, we will need to:
 
 * Implement a calendar UI system.
@@ -20,17 +22,21 @@ There are four systems in which this requirement must be satisfied: the Organize
 
 # Analysis
 
-Made by Miguel Ángel & Manuel
+Made by Miguel Ángel and Manuel. ![Static Badge](https://img.shields.io/badge/Group%20B-Analysis-green)
+
 ![](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/f0b1744d-cb51-452e-8bdf-c816ea51d7e8)
 
 # Design
-Done by Lucía and Elena
+
+Done by Lucía and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A-Design-yellow)
 
 The classes are the same in the three client systems as it can be seen below, they should be implemented as a module that will be reused.
 
 ![It4-Design Class Diagram-Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/efaa5edd-b0de-4321-9cf9-9f8cda77a02f)
 
 # Implementation
+
+Done by Lucía and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A-Implementation-red)
 
 | Class | Version |
 | ----- | ------- |
@@ -45,3 +51,7 @@ The classes are the same in the three client systems as it can be seen below, th
 | Broker | 0.2.0 |
 
 # Testing
+
+Done by Helena. ![Static Badge](https://img.shields.io/badge/Group%20A-Testing-purple)
+
+Not done.
