@@ -32,7 +32,12 @@ Done by Helena and Aymina. ![Static Badge](https://img.shields.io/badge/Group%20
 
 Done by Lucía and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A-Design-yellow)
 
+Old version:
 ![It2-Design](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/70540219-3a8e-4bef-9919-5b6d9170f3a1)
+
+New version:
+![Collect attendance - Client Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/dbc69332-cd6c-43d1-b519-6923c5d6289d)
+![Collect attendance - Server Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/59cb6a27-00de-4d52-8937-176af0b7b34c)
 
 ## Implementation
 
