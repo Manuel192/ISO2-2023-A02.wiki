@@ -36,7 +36,7 @@ The design involves a Class Diagram regarding the different Models and views of 
 
 ![Add, delete, edit, plan   display events - Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/fa8b13e8-8b1c-403a-ad06-08c464d53a0e)
 
-Take a look at the [changes](#note) made
+**Take a look at the [changes](#note) made**
 
 ## Implementation
 Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/badge/Group%20B-Implementation-red)
