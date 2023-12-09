@@ -27,9 +27,7 @@ Done by Helena and Aymina. ![Static Badge](https://img.shields.io/badge/Group%20
 Old version:
 ![image](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/114600817/97b50de5-b716-4632-9794-39d249727ece)
 
-New version:
-![Assign member to a course - Client Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/e2a09689-4583-41f9-a3d2-5e4c23c254e7)
-![Assign member to a course - Server Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/30969366-85a2-4327-a78d-b73cdb4c9dbd)
+**Take a look at the [changes](#note) made**
 
 # Implementation
 Done by Helena and Aymina. ![Static Badge](https://img.shields.io/badge/Group%20C-Implementation-red)
@@ -53,3 +51,12 @@ Helped by the use of code Autogeneration, we forward-engineered the diagrams fro
 Done by Lucia and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A-Testing-purple)
 
 Not done.
+
+## Changes made
+
+>[!NOTE]
+>In [Emergency Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-2) We changed our initial approach for the diagrams, as now we have realized we need to have separate diagrams for the client and server systems.
+
+New version:
+![Assign member to a course - Client Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/e2a09689-4583-41f9-a3d2-5e4c23c254e7)
+![Assign member to a course - Server Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/30969366-85a2-4327-a78d-b73cdb4c9dbd)
