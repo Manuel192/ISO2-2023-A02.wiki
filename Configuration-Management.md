@@ -152,6 +152,6 @@ The release plan should include main details about software use and the correspo
 
 When we are about to finish a cycle (that is, on the Transition Phase), first we create a new **alpha release** after finishing the construction phase (X.Y.Z-alpha) that will be available only for a small number of stakeholders (testers from the development team) and will last for an entire week. After correcting the alpha release, we would have a new beta release (X.Y.Z-beta) for a bigger number of stakeholders to give feedback for another week . After correcting the **beta release**, we would have a new final release (X.Y.Z) open to the public. Then, the **final release** (X.Y.Z) is the public API available for everyone. In the case of the first cycle, this version would be available on 22/12/2023.
 
-* Alpha release: it begins on 7/12/2023 and lasts on 14/12/2023
+* Alpha release: it begins on 11/12/2023 and lasts on 14/12/2023
 * Beta release: it begins on 15/12/2023 and ends on 21/12/2023
 * Final release: on 22/12/2023
