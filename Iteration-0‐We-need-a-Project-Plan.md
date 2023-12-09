@@ -193,7 +193,7 @@ We have additional costs, such as the cost per desk, the cost per building and t
 ## Project Calendar
 The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of November and ends on January the 30th.
 
-![calendar](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/1abf4c70-6546-4e38-aa4e-fe42883a892b)
+![calendar](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/bd2b3ce8-c9a6-4150-befc-c8dec2be9ee1)
 
 Here's another calendar with just the beginning and the end of each iteration
 ![november](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/d5fbcd97-119e-4c0c-b7e2-d03cf14ba0bd)
