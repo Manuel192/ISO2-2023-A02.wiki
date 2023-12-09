@@ -35,9 +35,7 @@ The classes are the same in the three client systems as it can be seen below, th
 Old version:
 ![It4-Design Class Diagram-Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/efaa5edd-b0de-4321-9cf9-9f8cda77a02f)
 
-New version:
-![Add to calendar - Client Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/e9e5316f-6d1b-4131-9aab-9ecd8899c0c0)
-![Add to calendar - Server Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/04f927cb-9a27-4065-a3fe-48fc36960048)
+**Take a look at the [changes](#note) made**
 
 # Implementation
 
@@ -60,3 +58,12 @@ Done by Lucía and Elena. ![Static Badge](https://img.shields.io/badge/Group%20A
 Done by Helena. ![Static Badge](https://img.shields.io/badge/Group%20C-Testing-purple)
 
 Not done.
+
+## Changes made
+
+>[!NOTE]
+>In [Emergency Meeting 2](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Meeting-Emergency-2) We changed our initial approach for the diagrams, as now we have realized we need to have separate diagrams for the client and server systems.
+
+New version:
+![Add to calendar - Client Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/e9e5316f-6d1b-4131-9aab-9ecd8899c0c0)
+![Add to calendar - Server Design Model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/04f927cb-9a27-4065-a3fe-48fc36960048)
