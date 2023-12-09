@@ -3,7 +3,7 @@
 
 # Purpose
 
-240-minute meeting, whose point is to discuss some issues realized by our boss' feedback and their impact on the project plan and organization. As well, we will need to progress on finishing the Inception phase once and for all.
+240-minute meeting, held on 23rd November, whose point is to discuss some issues realized by our boss' feedback and their impact on the project plan and organization. As well, we will need to progress on finishing the Inception phase once and for all.
 
 # Attendance list
 
