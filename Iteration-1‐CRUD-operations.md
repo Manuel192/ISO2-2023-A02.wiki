@@ -26,7 +26,7 @@ To store them we need persistence, so we need a database on the server side.
 
 Done by Elena and Lucia. ![Static Badge](https://img.shields.io/badge/Group%20A-Analysis-green)
 
-![It1-Analysis](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/80e36917-8a4d-438e-a472-6811ecb431b8)
+![Add, delete, edit, plan   display events - Analysis model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/4534471a-b12f-49f2-8b56-ca50bb18c944)
 
 ## Design
 
@@ -34,7 +34,7 @@ Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/
 
 The design involves a Class Diagram regarding the different Models and views of the system, as well as a Control class to interact with each other:
 
-![Design Class Diagram](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/ba0a4793-be64-4598-90b6-4b6731750d6a)
+![Add, delete, edit, plan   display events - Design model](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/fa8b13e8-8b1c-403a-ad06-08c464d53a0e) (Old version)
 
 ## Implementation
 Done by Miguel Ángel, Manuel and Dilan. ![Static Badge](https://img.shields.io/badge/Group%20B-Implementation-red)
