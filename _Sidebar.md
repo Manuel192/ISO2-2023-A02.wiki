@@ -2,6 +2,7 @@
 >- ## [Home][home]  
 >- ### [Configuration Management][confman]  
 >- ### [Quality Management][qualityman]
+>- ### [Testing Management][testingman]
 >- ### [Releases][releases] 
 <details>
     <summary><h2> Unified Development Process </h2></summary>
@@ -41,4 +42,5 @@
 [home]: https://github.com/ManuehGitHub/ISO2-2023-A02/wiki
 [confman]: https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Configuration-Management
 [qualityman]: https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Quality-Management
+[testingman]: https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Testing-Management
 [releases]: https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Releases
