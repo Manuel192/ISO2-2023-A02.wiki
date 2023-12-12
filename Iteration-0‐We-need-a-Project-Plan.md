@@ -198,8 +198,6 @@ The Project Calendar is the result of putting down the estimated effort for each
 Here's another calendar with just the beginning and the end of each iteration
 ![november](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/d5fbcd97-119e-4c0c-b7e2-d03cf14ba0bd)
 ![december](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/60263706-5691-4750-8ee9-fc4d3dd6f341)
-![january](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/3ec25461-3a83-439e-a9f6-6eca93a46b4c)
-![february](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/1007d061-afc1-4d9b-8690-9b8d1950497b)
 
 
 As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461804/ISoII_Theoretical_Distribution.xlsx).
