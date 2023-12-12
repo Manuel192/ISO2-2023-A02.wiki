@@ -22,7 +22,7 @@ We are team 02 from the subject Software Engineering 2 (Escuela Superior de Info
 * Elena Ballesteros Morallón
 * Helena Neves García
 * Dilan Kubay
-* Aymina Yilik
+* Aymina Yılık
 * Manuel Perales Briones
 
 ## Tools used
