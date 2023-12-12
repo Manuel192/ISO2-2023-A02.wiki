@@ -18,16 +18,16 @@ One of the main advices we received was to used POM packaging in each Maven proj
 
 ## 2. Versioning Table
 
-It would be interesting to keep the traceability of the system by putting the final state of the system after each iteration. An issue will be created for stating this on the project plan.
+It would be interesting to keep the traceability of the system by putting the final state of the system after each iteration. An issue will be created for stating this on the project plan. 
 
-## 3. Configuration Management release name change
-
-The team had a wrong idea of the Release name order. From now on, tweaks to the wiki will be made so that the Beta version starts earlier and the same for the Alpha Version. This means another Issue will be opened as accorded in our Change Management Plan.
-
-## 4. Release Management change
+## 3. Release Management change
 
 Although the name of the releases has been updated, we need to keep track of the system's evolution by putting which version of the systems will be released with the Beta and Alpha Versions. We will make a decision and an issue will be created for documenting it on the corresponding section of the Configuration Management Plan.
 
-## 5. Commit Name Change
+## 4. Commit Name Change
 
 After receiving feedback, the team has decided to change the name of the commits, as it was inadequate: each commit name should include to which version has the system evolved from the previous commit. For changing those names, we need to open an issue to register the task.
+
+## 5. Changes in the Systems' Use Case Diagrams
+
+The Server Use Case Diagram was incomplete. It was lacking the database actor. Also, we were given the advice to change the colours of the use cases of the different systems to be more visually attractive and easy to follow. For that reason, a new Issue will be published for making those changes.
