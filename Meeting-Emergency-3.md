@@ -1,0 +1,33 @@
+# Purpose
+
+After receiving some feedback from our boss, we have noted some issues with the current state of the project, to be fixed before releasing the Beta version.
+
+# Attendance List
+
+>- Elena Ballesteros Morallón 
+>- Helena Neves García
+>- Lucía Martín Serrano
+>- Manuel Perales Briones
+>- Miguel Ángel Ruiz Arreaza
+
+# Issues
+
+## 1. POM Packaging
+
+One of the main advices we received was to used POM packaging in each Maven project (we have a project per system) and to use JAR packaging for the corresponding modules. This will be changed in the future, but from this moment, an issue will be stated.
+
+## 2. Versioning Table
+
+It would be interesting to keep the traceability of the system by putting the final state of the system after each iteration. An issue will be created for stating this on the project plan.
+
+## 3. Configuration Management release name change
+
+The team had a wrong idea of the Release name order. From now on, tweaks to the wiki will be made so that the Beta version starts earlier and the same for the Alpha Version. This means another Issue will be opened as accorded in our Change Management Plan.
+
+## 4. Release Management change
+
+Although the name of the releases has been updated, we need to keep track of the system's evolution by putting which version of the systems will be released with the Beta and Alpha Versions. We will make a decision and an issue will be created for documenting it on the corresponding section of the Configuration Management Plan.
+
+## 5. Commit Name Change
+
+After receiving feedback, the team has decided to change the name of the commits, as it was inadequate: each commit name should include to which version has the system evolved from the previous commit. For changing those names, we need to open an issue to register the task.
