@@ -14,7 +14,7 @@ After receiving some feedback from our boss, we have noted some issues with the 
 
 ## 1. POM Packaging
 
-One of the main advices we received was to used POM packaging in each Maven project (we have a project per system) and to use JAR packaging for the corresponding modules. This will be changed in the future, but from this moment, an issue will be stated.
+One of the main pieces of advice we received was to use POM packaging in each Maven project (we have a project per system) and to use JAR packaging for the corresponding modules. This will be changed in the future, but from this moment, an issue will be stated.
 
 ## 2. Versioning Table
 
