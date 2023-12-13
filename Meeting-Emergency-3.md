@@ -1,6 +1,6 @@
 # Purpose
 
-After receiving some feedback from our boss, we have noted some issues with the current state of the project, to be fixed before releasing the Beta version.
+After receiving some feedback from our boss, we have noted some issues with the current state of the project, to be fixed before releasing the Alpha version.
 
 # Attendance List
 
