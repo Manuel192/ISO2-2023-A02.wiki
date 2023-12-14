@@ -67,16 +67,6 @@ Starting version: v.0.1.0
 
 The **x** is increased when those that make the current state incompatible with the previous classes, the **y** is incremented when we make any change that does not affect compatibility and the **z** is increased when there is a bugfix or we add a patch.
 
-### 2.2 Package Versioning
-
-    **x.y.z**
-
-        x: major Integration
-        y: minor Integration
-        z: bugfixes/patches
-
-Starting version: v.0.1.0
-
 The **x** is increased when we add a new class or classes, the **y** is incremented when we add a new method or methods and the **z** is increased when there is a bugfix or we add a patch.
 
 ### 2.3 Module Versioning
