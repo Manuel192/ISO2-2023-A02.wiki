@@ -59,7 +59,7 @@ The numbering of the requirements
 >- ATT.FR.9- Evaluate event.
 >- ATT.FR.10- Request attendance certificate for an event.
 >- ATT.FR.11- Request an attendance certificate for attending a set of events.
->- ATT.FR.12- Perform atendee queries.
+>- ATT.FR.12- Perform attendee queries.
 
 ### 2.3 Manager System:
 
@@ -93,7 +93,7 @@ The numbering of the requirements
 
 ## Let in the Use Cases!
 
-First we need to define our use cases:
+First, we need to define our use cases:
 
 >- UC.1- (ORG.FR.1 and SER.FR.1)- Add – Delete – Edit – Display – Plan an event.
 >- UC.2- (ORG.FR.2 and SER.FR.2)- Collect attendance to an event.
@@ -185,11 +185,11 @@ Here's another calendar with just the beginning and the end of each iteration
 ![december](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95474265/60263706-5691-4750-8ee9-fc4d3dd6f341)
 
 
-As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13461804/ISoII_Theoretical_Distribution.xlsx).
+As a final remark, the file containing the project calendar has been uploaded to the wiki. You can see it [here](https://github.com/ManuehGitHub/ISO2-2023-A02/files/13677401/ISoII_Lab_Distribution.xlsx).
 
 
 ## Assumptions made
 
-* One of the assumptions we made is to make the teams multidisciplinary, because the efforts we calculated for each disciplines are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
+* One of the assumptions we made is to make the teams multidisciplinary because the efforts we calculated for each discipline are not balanced and some teams would work way more than others (which would not be fair as we all have other subjects), and also we want every team to perform in every discipline so it makes the project more interesting.  
 
 * We also mapped 2 functional requirements (FR.13 & FR.14) into one use case (UC.13) because they are very similar and we think it is better to have one use case for both of them.
