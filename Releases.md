@@ -1,8 +1,8 @@
 # Alpha
 
-## Alpha Release (7/12/2023)
+## Alpha Release (11/12/2023)
 
-The Alpha Release, which was intended to come on 11/12/2023, has been delayed due to some issues
+The Alpha Release, which was intended to come on 11/12/2023, has been delayed due to some issues.......
 
 <table>
 <thead style="text-align:center">
