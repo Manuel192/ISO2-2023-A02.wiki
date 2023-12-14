@@ -14,25 +14,25 @@ The Alpha Release, which was intended to come on 11/12/2023, has been delayed du
 </thead>
 <tbody style="text-align:center">
   <tr style="text-align:center">
-    <td>Server system SER v.0.4.2</td>
+    <td>Server system SER v.1.0.0-alpha</td>
     <td>M.SER.1 v.0.4.2</td>
     <td><p>Alarm v.0.1.0</p><p>Assignment v.0.1.0</p><p>Assignment_Server_DAO v.0.1.0</p><p>Attendance v.0.1.0</p><p>Attendance_Server_DAO v.0.1.0</p><p>Event v.0.2.0</p><p>Event_Server_DAO v.0.1.0</p><p>Event_Types v.0.1.0</p><p>Server_Communicator v.0.1.1</p><p>User v.0.1.0</p><p>Broker v.0.2.1</p></td>
 </tr>
 
 <tr style="text-align:center">
-    <td>Attendee system ATTENDEE v.0.1.1</td>
+    <td>Attendee system ATTENDEE v.1.0.0-alpha</td>
     <td>M.ATT.1 v.0.1.1</td>
     <td><p>Alarm v.0.1.0</p><p>Control_Calendar v.0.1.0</p><p>Event v.0.2.0</p><p>User v.0.1.0</p><p>UI_AddToCalendar v.0.1.0</p></td>
 </tr>
 
 <tr style="text-align:center">
-    <td>Manager system MAN v.0.1.1</td>
+    <td>Manager system MAN v.1.0.0-alpha</td>
     <td>M.MAN.1 v.0.1.1</td>
     <td><p>Course v.0.1.0</p><p>Control_Assignment v.0.1.0</p><p>Member v.0.2.0</p><p>Member_Types v.0.1.0</p><p>UI_AssignToCourse v.0.1.0</p></td>
 </tr>
 
 <tr style="text-align:center">
-    <td>Organizer system ORG v.0.1.1</td>
+    <td>Organizer system ORG v.1.0.0-alpha</td>
     <td>M.ORG.1 v.0.1.1</td>
     <td><p>Attendance v.0.1.1</p><p>Attendance_Client_DAO v.0.1.1</p><p>Control_Attendance v.0.1.1</p><p>Event v.0.2.1</p><p>Event_Client_DAO v.0.1.1</p><p>Event_Types v.0.1.0</p><p>UI_CRUDEvent v.0.1.0</p><p>UI_CollectAttendance_F2F</p><p>UI_CollectAttendance v.0.1.0</p><p>UI_DisplayEvents v.0.1.0</p></td>
 </tr>
