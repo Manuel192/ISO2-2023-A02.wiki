@@ -142,20 +142,19 @@ In order to tackle critical functions first, a risk analysis has been made and d
 
 ### Organizer system
 
-![UseCase_Organizer](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/888ac462-37c6-401a-a06c-e4dc5ed71046)
-
+![organizer](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/37a7bca0-a393-43ef-afff-81dd57b2a7b4)
 
 ### Attendee system
 
-![UseCase_Attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/0f212f6b-a2c4-4ce7-9536-00760aeeee88)
+![attendee](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/50616ebc-f9dd-4196-a91c-a0054b6e813c)
 
 ### Manager system
 
-![UC_Managing](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/48747d00-724d-4d54-8e53-165446044423)
+![manager](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/abf4a531-a940-40f8-a055-bc12ed0735b1)
 
 ### Server system
 
-![It0-Server](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/95283299/4352bcd3-7318-45a8-af54-84a20fe4f7d0)
+![server](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/127752570/4f3e4fbb-d758-4ca3-a670-32bd1a72e528)
 
 ## Estimated Efforts
 
