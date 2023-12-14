@@ -69,7 +69,7 @@ The **x** is increased when those that make the current state incompatible with 
 
 The **x** is increased when we add a new class or classes, the **y** is incremented when we add a new method or methods and the **z** is increased when there is a bugfix or we add a patch.
 
-### 2.3 Module Versioning
+### 2.2 Module Versioning
 
     **x.y.z**
 
@@ -81,7 +81,7 @@ Starting version: v.0.1.0
 
 The **x** is increased when we add a new package or packages, the **y** is incremented when we add a new class or classes and the **z** is increased when there is a bugfix or we add a patch.
 
-### 2.4 Release Versioning
+### 2.3 Release Versioning
 
     **X.Y.Z**
 
