@@ -27,6 +27,7 @@ We are team 02 from the subject Software Engineering 2 (Escuela Superior de Info
 
 ## Tools used
 
+* Microsoft Teams
 * Visual Paradigm 17.0
 * Microsoft Word
 * Eclipse IDE 2023.9
