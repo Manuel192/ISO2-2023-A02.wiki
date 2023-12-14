@@ -14,7 +14,7 @@ After receiving some feedback from our boss, we have noted some issues with the 
 
 ## 1. POM Packaging
 
-One of the main pieces of advice we received was to use POM packaging in each Maven project (we have a project per system) and to use JAR packaging for the corresponding modules. This will be changed in the future, but from this moment, an issue will be stated.
+One of the main pieces of advice we received was to use POM packaging in each Maven project (we have a project per system) and to use JAR packaging for the corresponding modules. This will be changed in the future, but from this moment, an [issue](https://github.com/ManuehGitHub/ISO2-2023-A02/issues/50) will be stated.
 
 ## 2. Versioning Table
 
@@ -26,8 +26,8 @@ Although the name of the releases has been updated, we need to keep track of the
 
 ## 4. Commit Name Change
 
-After receiving feedback, the team has decided to change the name of the commits, as it was inadequate: each commit name should include to which version has the system evolved from the previous commit. For changing those names, we need to open an issue to register the task.
+After receiving feedback, the team decided to change the name of the commits, as it was inadequate: each commit name should include to which version has the system evolved from the previous commit. To change those names, we need to open an issue to register the task.
 
 ## 5. Changes in the Systems' Use Case Diagrams
 
-The Server Use Case Diagram was incomplete. It was lacking the database actor. Also, we were given the advice to change the colours of the use cases of the different systems to be more visually attractive and easy to follow. For that reason, a new Issue will be published for making those changes.
+The Server Use Case Diagram was incomplete. It was lacking the database actor. Also, we were given the advice to change the colours of the use cases of the different systems to be more visually attractive and easy to follow. For that reason, a new Issue [Issuue #52](https://github.com/ManuehGitHub/ISO2-2023-A02/issues/52) will be published for making those changes.
