@@ -4,6 +4,7 @@
 >- ### [Quality Management][qualityman]
 >- ### [Testing Management][testingman]
 >- ### [Releases][releases] 
+>- ### [Traceability](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Traceability)
 <details>
     <summary><h2> Unified Development Process </h2></summary>
 
@@ -36,7 +37,6 @@
     <summary><h2> Miscellaneous </h2></summary>
 
 >- ### [Old Iteration 0](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Old-Iteration-0)
->- ### [Traceability](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Traceability)
 
 </details>
 
