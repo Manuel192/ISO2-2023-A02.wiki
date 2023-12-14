@@ -173,7 +173,7 @@ The estimation of the cost of the project is based on the hours planned for each
 
 We have additional costs, such as the cost per desk, the cost per building and the fixed costs for the Inception and Transition phases. We have assume that all of these costs will be 2500€ per month and we spend 3 months in total.
 
-![Cost](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/9fbd9336-958c-41a9-8802-7d8ddb462c09))
+![Cost](https://github.com/ManuehGitHub/ISO2-2023-A02/assets/96320400/9fbd9336-958c-41a9-8802-7d8ddb462c09)
 
 ## Project Calendar
 The Project Calendar is the result of putting down the estimated effort for each Use Case on a calendar. The calendar is divided in weeks, and each week has 5 working days. The project starts on the 13st of November and ends on January the 30th.
