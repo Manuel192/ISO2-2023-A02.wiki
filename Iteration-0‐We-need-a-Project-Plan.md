@@ -50,13 +50,6 @@ The numbering of the requirements
 >- ORG.FR.3- Generate certificates of attendance.
 >- ORG.FR.4- Create Event Quality surveys.
 >- ORG.FR.5- Manage organizer queries.
->- ORG.FR.6- Consult event in the attendee's calendar.
->- ORG.FR.7- Add event to the attendee's calendar.
->- ORG.FR.8- Register Attendance for an event.
->- ORG.FR.9- Evaluate event.
->- ORG.FR.10- Request attendance certificate for an event.
->- ORG.FR.11- Request an attendance certificate for attending a set of events.
->- ORG.FR.12- Perform atendee queries.
 
 ### 2.2 Attendee System:
 
@@ -70,13 +63,6 @@ The numbering of the requirements
 
 ### 2.3 Manager System:
 
->- MAN.FR.6- Consult event in the attendee's calendar.
->- MAN.FR.7- Add event to the attendee's calendar.
->- MAN.FR.8- Register Attendance for an event.
->- MAN.FR.9- Evaluate event.
->- MAN.FR.10- Request attendance certificate for an event.
->- MAN.FR.11- Request an attendance certificate for attending a set of events.
->- MAN.FR.12- Perform atendee queries.
 >- MAN.FR 13- Assign student of the educative community to a course.
 >- MAN.FR.14- Assign teacher to a course.
 >- MAN.FR.15- Generate reports of organizational activity.
@@ -114,13 +100,13 @@ First we need to define our use cases:
 >- UC.3- (ORG.FR.3 and SER.FR.3)- Generate certificates of attendance.
 >- UC.4- (ORG.FR.4 and SER.FR.4)- Create Event Quality surveys.
 >- UC.5- (ORG.FR.5 and SER.FR.5)- Manage organizer queries.
->- UC.6- (ORG.FR.6, ATT.FR.6, MAN.FR.6, and SER.FR.6)- Consult event in the attendee's calendar.
->- UC.7- (ORG.FR.7, ATT.FR.7, MAN.FR.7, and SER.FR.7)- Add event to the attendee's calendar.
->- UC.8- (ORG.FR.8, ATT.FR.8, MAN.FR.8, and SER.FR.8)- Register Attendance for an event.
->- UC.9- (ORG.FR.9, ATT.FR.9, MAN.FR.9, and SER.FR.9)- Evaluate event.
->- UC.10- (ORG.FR.10, ATT.FR.10, MAN.FR.10, and SER.FR.10)- Request attendance certificate for an event.
->- UC.11- (ORG.FR.11, ATT.FR.11, MAN.FR.11, and SER.FR.11)- Request an attendance certificate for attending a set of events.
->- UC.12- (ORG.FR.12, ATT.FR.12, MAN.FR.12, and SER.FR.12)- Manage atendee queries.
+>- UC.6- (ORG.FR.6 and SER.FR.6)- Consult event in the attendee's calendar.
+>- UC.7- (ATT.FR.7 and SER.FR.7)- Add event to the attendee's calendar.
+>- UC.8- (ATT.FR.8 and SER.FR.8)- Register Attendance for an event.
+>- UC.9- (ATT.FR.9 and SER.FR.9)- Evaluate event.
+>- UC.10- (ATT.FR.10 and SER.FR.10)- Request attendance certificate for an event.
+>- UC.11- (ATT.FR.11 and SER.FR.11)- Request an attendance certificate for attending a set of events.
+>- UC.12- (ATT.FR.12 and SER.FR.12)- Manage atendee queries.
 >- UC.13- (MAN.FR.13 & MAN.FR.14 and SER.FR.13 & SER.FR.14)- Assign member of the educative community or teacher to a course.
 >- UC.14- (MAN.FR.15 and SER.FR.15)- Generate reports of organizational activity.
 >- UC.15- (MAN.FR.16 and SER.FR.16)- Generate reports on the attendance activity.
