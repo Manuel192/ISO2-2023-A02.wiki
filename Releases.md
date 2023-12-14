@@ -10,10 +10,6 @@ The Alpha Release, which was intended to come on 11/12/2023, has been delayed du
     <th><b>Systems</b></th>
     <th><b>Module</b></th>
     <th><b>Classes</b></th>
-    <th><b>---</b></th>
-    <th><b>Systems</b></th>
-    <th><b>Module</b></th>
-    <th><b>Classes</b></th>
   </tr>
 </thead>
 <tbody style="text-align:center">
