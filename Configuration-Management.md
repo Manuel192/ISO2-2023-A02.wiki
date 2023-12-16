@@ -145,3 +145,6 @@ When we are about to finish a cycle (that is, on the Transition Phase), first we
 * Alpha release: it begins on 11/12/2023 and lasts on 14/12/2023
 * Beta release: it begins on 15/12/2023 and ends on 21/12/2023
 * Final release: on 22/12/2023
+
+>[!NOTE]
+>In [Release page](https://github.com/ManuehGitHub/ISO2-2023-A02/wiki/Releases) There's the final configuration of each release and the changes made on their scheduling.
