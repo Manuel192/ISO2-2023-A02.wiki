@@ -1,6 +1,6 @@
 # Alpha
 
-## Alpha Release (11/12/2023)
+## Alpha Release (15/12/2023)
 
 The Alpha Release, which was intended to come on 11/12/2023, has been delayed due to some issues with the Maven structure of the project. It has been finally released on 15/12/2023 with the following configuration.
 
