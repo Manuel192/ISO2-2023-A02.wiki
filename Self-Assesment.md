@@ -14,3 +14,5 @@
 ahora al final en diciembre hemos trabajado más con maven y tambien usandolo para el trabajo teorico 2. Hemos aprendido: la estructura, como tener subproyectos que se juntan solos, los modulos, dependencias, como tener un repositorio maven...
 
 * En cuanto a los componentes del grupo: la
+
+# Personal Assessment
