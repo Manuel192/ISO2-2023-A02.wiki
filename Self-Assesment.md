@@ -1,6 +1,9 @@
 # GROUP'S OPINION
 
-* inicios --> caos total
+The group decided to take the collective opinion as if it were a story of evolution. You are thus welcomed to **the story of our evolution**.
+
+In its first steps, the group was before a chaotic mush of different issues to settle down: a huge requirement paper with some initial additional hidden necessities, lots of tools to be discovered and used, and the responsibility of handling the project correctly.
+
 * dos semanas hasta que nos enteramos de to, empezamos a organizar las llamadas en team con un orden del dia y aunque no se cumplieran los puntos designados para la llamada siempre acababamos mandando tarea
 * empezamos a organizar la planificacion y a ponernos las pilas
 * cuando nos dimos cuenta de que estabamos en un periodo de analisis-paralisis decidimos tomar cartas en el asunto y empezar las iteraciones aunque no tuvieramos el plannning completado hasta el final. 
