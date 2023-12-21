@@ -58,7 +58,7 @@ What is the alpha version based on?
 
 Alpha release was available for a small number of stakeholders who were testers from the development team. So, this release is available for a bigger number of stakeholders for new feedback. This feedback was supposed to be recollected in a week but due to the delay in the alpha release it had to be collected in less time as the Final Release is on the 22nd of December.
 
-### Alpha System Versions
+### Beta System Versions
 
 >- Server. `SER v.1.0.0-beta`
 >- Attendee. `ATT v.1.0.0-beta`
