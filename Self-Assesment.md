@@ -30,6 +30,14 @@ We asked ChatGPT for the mark of our project, and it answered that 9 out of 10 w
 # Personal Assessment
 
 ## Elena Ballesteros Morallón
+This project has been a rollercoaster of emotions until the end. In the beginning it was overwhelming with everything we had to do and as time went by, we realized that we were not making progress, so we had to decide to work with what we had, even if it wasn't perfect. 
+
+Our team decided that we would rotate each iteration so that we could all participate in all disciplines and the time we spent was more or less equal. It was a bit chaotic, because in each iteration you had to learn something new: the requirements analysis, adjusting to the design that others had done to do the implementation with Maven even if you didn't agree with it, etc. Still, I think it was a good decision.
+
+In the end, you realise how much you've learned, because this is not just about developing a project, not even a programming job. It's about learning from your mistakes, making an effort, making decisions (good or bad), trusting your colleagues and learning to listen to the opinions of others. It's collaborative work, it couldn't be done alone.
+
+Although we faced obstacles, I think the experience has been enlightening and has given me a deeper understanding of the dynamics of teamwork and project management in the real world. In fact, it was interesting to make our own decisions in order to solve the problems we encountered as quickly and efficiently as possible. 
+
 ## Lucía Martín Serrano
 
 ## Dilan Kubay
