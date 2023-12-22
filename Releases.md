@@ -69,3 +69,20 @@ Alpha release was available for a small number of stakeholders who were testers 
 ### Release Configuration
 
 Beta did not have any change from Alpha Release.
+
+## Final Release (22/12/2023)
+
+This release is the public API available for everyone.
+
+### Final Release System Versions
+
+>- Server. `SER v.1.0.0`
+>- Attendee. `ATT v.1.0.0`
+>- Manager. `MAN v.1.0.0`
+>- Organizer. `ORG v.1.0.0`
+
+
+### Release Configuration
+
+This release did not have any change from beta.
+
