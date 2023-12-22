@@ -53,7 +53,7 @@ Talking about the latter concept, I previously had little to no idea of how to m
 
 The only concern I have about the project is the way we managed time and knowledge. It would have been a lot easier if JUnit and Maven were explained in more detail (at least, the type of structure in Maven for an average project with different systems).
 
-In my opinion, the project would deserve a mark of 6.5 out of 10. The execution of the plan was correct, but it went down due to mistakes on the planning stages caused by the team's inexperience.
+In my opinion, the project would deserve a mark of 7 out of 10 and around a 24% of global contribution. The execution of the plan was correct, but it went down due to mistakes on the planning stages caused by the team's inexperience.
 
 I think this project has been a lesson for us not to look always for perfection on first try when the environment is unknown, and to focus on each fix or part of the plan as a task as any other.
 
