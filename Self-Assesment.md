@@ -49,7 +49,7 @@ Firstly, the hours of work invested by the team were substantial, and I genuinel
 
 Secondly, while my personal contribution was a bit affected by the lack of participation of my partner, I managed to fulfil the assigned tasks. This experience has not only taught me about facing challenges within a team but also highlighted the importance of a supportive work environment.
 
-In conclusion, considering both individual efforts and the collective dedication of the team, I believe the project would deserve a mark of 7 out of 10 and, for me, around a 16% of global contribution (but this percentage 
+In conclusion, considering both individual efforts and the collective dedication of the team, I believe the project would deserve a mark of 7 out of 10 and, for me, around a 16% of global contribution (but this percentage doesn’t reflect all the lessons learned throughout this project).
 
 And about the course, I strongly believe that Maven should be introduced in Sw Engineering I, since in Sw Engineering II there is no much time. Because that way, by the time we reach Sw Engineering II, we have gained some familiarity with Maven's functionalities and we can fully focus on the planning and the project itself.
 
