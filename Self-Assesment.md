@@ -36,7 +36,7 @@ Our team decided that we would rotate each iteration so that we could all partic
 
 In the end, you realise how much you've learned, because this is not just about developing a project, not even a programming job. It's about learning from your mistakes, making an effort, making decisions (good or bad), trusting your colleagues and learning to listen to the opinions of others. It's collaborative work, it couldn't be done alone.
 
-Although we faced obstacles, I think the experience has been enlightening and has given me a deeper understanding of the dynamics of teamwork and project management in the real world. In fact, it was interesting to make our own decisions in order to solve the problems we encountered as quickly and efficiently as possible. 
+Although we faced obstacles, I think the experience has been enlightening and has given me a deeper understanding of the dynamics of teamwork and project management in the real world. In fact, it was interesting to make our own decisions in order to solve the problems we encountered as quickly and efficiently as possible. So, I would give the project a grade of 8 out of 10.
 
 ## Lucía Martín Serrano
 
