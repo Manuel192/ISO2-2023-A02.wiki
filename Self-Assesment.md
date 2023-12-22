@@ -33,6 +33,7 @@ We asked ChatGPT for the mark of our project, and it answered that 9 out of 10 w
 ## Lucía Martín Serrano
 
 ## Dilan Kubay
+gjfkd
 ## Helena Neves García
 ## Manuel Perales Briones
 ## Miguel Ángel Ruiz Arreaza
