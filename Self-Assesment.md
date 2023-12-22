@@ -33,6 +33,7 @@ We asked ChatGPT for the mark of our project, and it answered that 9 out of 10 w
 ## Lucía Martín Serrano
 
 ## Dilan Kubay
+Looking back on our project, we learned that things that seem easy at the beginning can get pretty tricky later on. Even If i couldnt participate as much as others I still learned so much in this project. Before this project I didin't have so much knowledge about working with other with people but now I have a better understanding.
 ## Helena Neves García
 ## Manuel Perales Briones
 ## Miguel Ángel Ruiz Arreaza
