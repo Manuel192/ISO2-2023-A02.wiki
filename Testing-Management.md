@@ -1,7 +1,7 @@
 Here are the links for the testing repositories:
-* [Testing problem 1](https://github.com/hnevesg/ISO2-2023-A02-Testing-P1)
-* [Testing problem 2](https://github.com/Lucia-Martin17/ISO2-2023-A02-Testing-P2)
-* [Testing problem 3](https://github.com/MiguelAruiz/ISO2-2023-A02-Testing-P3)
+* [Testing problem 1 - Person](https://github.com/hnevesg/ISO2-2023-A02-Testing-P1)
+* [Testing problem 2 - Quadratic Equation](https://github.com/Lucia-Martin17/ISO2-2023-A02-Testing-P2)
+* [Testing problem 3 - Gravity](https://github.com/MiguelAruiz/ISO2-2023-A02-Testing-P3)
 
 # Members:
 
