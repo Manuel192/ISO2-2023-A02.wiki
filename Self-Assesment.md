@@ -42,6 +42,7 @@ Although we faced obstacles, I think the experience has been enlightening and ha
 
 ## Dilan Kubay
 Looking back on our project, we learned that things that seem easy at the beginning can get pretty tricky later on. Even If i couldnt participate as much as others I still learned so much in this project. Before this project I didin't have so much knowledge about working with other with people but now I have a better understanding.
+In my opinion, the project would deserve a mark of 7 out of 10. Even if it's not an advanced project our team still did a good job in a short amout of time. 
 ## Helena Neves García
 ## Manuel Perales Briones
 ## Miguel Ángel Ruiz Arreaza
