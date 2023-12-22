@@ -44,6 +44,15 @@ Although we faced obstacles, I think the experience has been enlightening and ha
 Looking back on our project, we learned that things that seem easy at the beginning can get pretty tricky later on. Even If i couldnt participate as much as others I still learned so much in this project. Before this project I didin't have so much knowledge about working with other with people but now I have a better understanding.
 In my opinion, the project would deserve a mark of 7 out of 10. Even if it's not an advanced project our team still did a good job in a short amout of time. 
 ## Helena Neves García
+
+Firstly, the hours of work invested by the team were substantial, and I genuinely appreciate the collective commitment to the project. Additionally, their readiness to assist with any challenges that arose during the project was crucial in overcoming obstacles and ensuring the completion of the project.
+
+Secondly, while my personal contribution was a bit affected by the lack of participation of my partner, I managed to fulfil the assigned tasks. This experience has not only taught me about facing challenges within a team but also highlighted the importance of a supportive work environment.
+
+In conclusion, considering both individual efforts and the collective dedication of the team, I believe the project would deserve a mark of 7 out of 10 and, for me, around a 16% of global contribution (but this percentage 
+
+And about the course, I strongly believe that Maven should be introduced in Sw Engineering I, since in Sw Engineering II there is no much time. Because that way, by the time we reach Sw Engineering II, we have gained some familiarity with Maven's functionalities and we can fully focus on the planning and the project itself.
+
 ## Manuel Perales Briones
 ## Miguel Ángel Ruiz Arreaza
 
