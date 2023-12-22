@@ -4,23 +4,13 @@ The group decided to take the collective opinion as if it were a story of evolut
 
 In its first steps, the group was before a chaotic mush of different issues to settle down: a huge requirement paper with some initial additional hidden necessities, lots of tools to be discovered and used, and the responsibility of handling the project correctly.
 
-* dos semanas hasta que nos enteramos de to, empezamos a organizar las llamadas en team con un orden del dia y aunque no se cumplieran los puntos designados para la llamada siempre acababamos mandando tarea
-
 Two weeks passed until we got to figure out the assignment and get a general idea of what we were supposed to do. The first thing crystal clear was that we had to meet regularly to catch up with the project's advancements, so we started to organize the calls with a digital agenda until we reached an agreement. It took little time for us to put roadmaps for each meeting. Even though we did not always accomplish the goals we had set for the meeting, we never ended the meeting empty-handed of tasks.
-
-* empezamos a organizar la planificacion y a ponernos las pilas
-* cuando nos dimos cuenta de que estabamos en un periodo de analisis-paralisis decidimos tomar cartas en el asunto y empezar las iteraciones aunque no tuvieramos el plannning completado hasta el final.
 
 The first task we had to face was the production of the project plan: Iteration 0. That is when we really started to organize ourselves and get in the mood for working. It all seemed to be easy until we got stuck on some requirements that were very similar, the Requirement-Use Case Mapping (we were not really sure about sticking to 1:1) and, most importantly, the system architecture plan. Such was the indecision that we spent days and days discussing about which was the correct way. We were not sure about the number of systems, the number of modules, the number of classes, the number of packages... We were not sure about anything due to our inexperience. We were stuck in the iteration 0 for a long time, and we were not able to move forward. We were in a state of analysis-paralysis.
 
-Thanks to the help of our boss, we discovered that project management was a synonim of variety, and the best was to try out whatever option felt right for us, since we were still on our "baby" stage and hitting the nail on the head was so difficult that correctness was out of the question for a main goal. We were not supposed to be perfect, we were supposed to learn. And thus, we decided to take a decision (even if not the correct one) and move on. If it was not the best, we would learn from it for future occasions.
-
-* tuvimos que reorganizar la iteracion 0 ---> PANIK ATTACK
+Thanks to the help of our boss, we discovered that project management was a synonim of variety, and the best was to try out whatever option felt right for us, since we were still on our "baby" stage and hitting the nail on the head was so difficult that correctness was out of the question for a main goal. We were not supposed to be perfect, we were supposed to learn. And thus, we decided to take a decision (even if not the correct one) and move on: we began the iterations without having a complete version of the project plan. If it was not the best, we would learn from it for future occasions.
 
 Handing in the project plan was a hard trial: days before the deadline, we discovered misconceptions in how system requirements were supposed to be named, and how to organize it along the different systems; the versioning was wrong, the documentation was as incomplete as inconsistent with the advancements in the Wiki's Meetings page, the project calendar was not finished and the cost had to be recalculated due to the changes in the project's requirements. We had to reorganize the whole iteration 0, and we had to do it fast. We were in a state of panic until it was finished. The good thing, however, was that we learnt how the project plan was supposed to be done, and we were able to apply it on our professional future.
-
-* Cada equipo estaba organizado y cumplia con los plazos de la planificacion asi que el proyecto no se retrasó nunca
-* Hablando el jefe nos dabamos cuenta de los problemas y teniamos que hacer reuniones de emergencia para solucionarlo cuanto antes. Por ejemplo, los diagramas de clases que estaban mal desde el principio, los de casos de uso.
 
 The rest of the iterations went by smoothly. We were organized and able to meet the deadlines, so the project's increments were never delayed.
 Other things apart, this smoothness was due to a lack on detail on the diagrams and the misorganization of the project's branching management. We had to hold emergency meetings, since our boss gave negative feedback regularly and soon, we had more stuff to fix than to produce. The reorganization of diagrams by system and not as a whole was a huge tasks that required may edits to the Visual Paradigm Project. And the problems kept coming in, but with time, they were being solved as they appeared, to the point they were rutinary tasks as any other and started to be the main points of the meetings. With time, the learning experience paid off, as we were able to produce a decent last Iteration (Iteration 4) with a good quality compared to the others.
@@ -28,9 +18,6 @@ Other things apart, this smoothness was due to a lack on detail on the diagrams 
 Finally, a discovery of the need of an utility module to handle the different systems' common functionalities made us realize that by far, the goal of the project was to learn, and not to produce a perfect project. We reacted to it by documenting the issue and proposing a solution, just to show that we knew what was wrong. The reason was that implementing the solution meant changing the project's architecture, thing we did not have time for. We were not able to implement it, but we were able to learn from it.
 
 The transition phase came in and everything left was to make some tweaks here and there, release the Alpha, the Beta and the commercial release. Finishing the journey.
-
-* MAVEN: cuando nos lo explicó ni idea, investigamos pero no lo entendiamos. Al principio creamos los proyectos en Maven con un pom
-ahora al final en diciembre hemos trabajado más con maven y tambien usandolo para el trabajo teorico 2. Hemos aprendido: la estructura, como tener subproyectos que se juntan solos, los modulos, dependencias, como tener un repositorio maven...
 
 How not to mention some of the tools we used during this experience, like Maven. When we were first introduced to it, we had no idea of what it was, and we fruitlessly investigated on our own, trying to understand it. We just pressed the button and the *pom.xml* generated.
 
@@ -59,8 +46,16 @@ To be honest, the conclusion of the project is that things that may look simple 
 
 Talking about the latter concept, I previously had little to no idea on how to make a project progress on a professional way. The notions obtained during the course will help me on future projects, since I now know the rules of the game.
 
-The only concern I have on the project is the way we managed time and 
+The only concern I have on the project is the way we managed time and knowledge. It would have been a lot easier if JUnit and Maven were explained in more detail (at least, the type of structure in Maven for an average project with different systems).
 
+In my opinion, the project would deserve a mark of 6.5 out of 10. Since the execution of the plan was correct, but it went down due to mistakes on the planning stages caused by the team's inexperience.
+
+I think this project has been a lesson for us not to look always for perfection at first try when the environment is unknown, and to focus on each fix or part of the plan as a task as any other.
+
+If I were to give tips for this subject, I would say that the most valuable one is to accept that the project is large, and most probably it won't be faced correctly, so the point of it is to give your first steps and discover the little you know, so you can begin to learn. This one tip is followed closely by another one: the quicker you realize how to work with Maven, the better. But it is important not to get frustrated or fear it if it appears as complex at first sight.
+
+
+Sw. Eng. 2 is a course that opens your eyes, by means of your mistakes. It is a very clever strategy since the beginning of learning from a mistake is accepting you were not initially right. If any recommendations, I would suggest putting the first control of projects a week or two before the ones planned on this year, so students can early spot those mistakes and begin evolving.
 
 ## Aymina Yılık
 
