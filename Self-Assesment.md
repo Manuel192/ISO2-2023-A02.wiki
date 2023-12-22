@@ -62,6 +62,23 @@ In conclusion, considering both individual efforts and the collective dedication
 And about the course, I strongly believe that Maven should be introduced in Sw Engineering I, since in Sw Engineering II there is no much time. Because that way, by the time we reach Sw Engineering II, we have gained some familiarity with Maven's functionalities and we can fully focus on the planning and the project itself.
 
 ## Manuel Perales Briones
+
+The aim of my personal assessment is not to focus on my team's work (read other personal assessments if that is what you look for), but to give a message for the future in a direct way. For the future students that consult this repository to use it as a reference to develop their own project, listen carefully:
+
+When you are given a briefcase full of tools, you know that they are useful for something, but you may not know what they are for. Same will happen to you here: new software tools, new working procedures... Get used to them from the very beginning (make the effort) and I can assure you that the pain will be reduced considerably.
+
+This is certainly the first actual cooperative project my team and I have developed in our lives, the same I expect from you. Until now, splitting tasks among members was more than enough, but when every decision must be agreed by more than three members that work style that worked out cannot be abused anymore.
+
+Thinking, failing and fixing and learning are the main actions that you start to train when you face this subject. The only "cheats" you have are these projects from previous years, and I really encourage you to make comparisons between them because none of them is perfectly developed.
+
+That is all for the future. Now, about our past: the organization started poorly, but as soon as we structured our meetings, everything went faster. Problems arised from the dust everytime, but my teammates increasingly got better at improvising when these situations happened. The communication started poorly, but with practice it reached a stable dynamic. Same pattern in all aspects: we improved. The best thing to do was standarizing our working strategy in every sense, and it really worked out well.
+
+Final score of the project: 7.5/10. Those missing points are due to the feeling of inconsistency and cancellation of parts that would have been useful.
+
+Nothing to add about the subject that my teammates have not said: work hard from minute 0, be prepared to get your eyes open and encourage your teachers to show the mandatory tools as soon as possible.
+
+Farewell SEngII lab.
+
 ## Miguel Ángel Ruiz Arreaza
 
 To be honest, the conclusion of the project is that things that may look simple at the beginning, may not be so simple at the end. We have learned that we should not underestimate the complexity of the project and that we should not be afraid of asking for help when we need it. We have also learned the value of making mistakes. They may look like a storm at first, but they help you to learn the rights and the wrongs of project management.
