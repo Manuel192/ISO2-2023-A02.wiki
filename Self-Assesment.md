@@ -80,6 +80,16 @@ Sw. Eng. 2 is a course that opens your eyes, by means of your mistakes. It is a 
 
 ## Aymina Yılık
 
+Well, for me this project was something that showed me collaboration since we didn't have any group projects back in my university. I knew it was a project that would show us being individuals but working as a whole and experiencing the work life (or simply simulating it). I think our project also showed me the importance of communication.
+
+I thought it would be a simple project but it got more complex with time and showed me new aspects and a mindset. Even though we had some problems (because of our inexperience), I liked the way we handled it in a short amount of time.
+
+I'm pretty thankful for my teammate since I didn't have some technical knowledge for this project she always made sure to let me know about everything.
+
+I'd give our project 7 out of 10, it wasn't a big project but still, we made efforts and tried our best.
+
+I liked the way Software Engineering 2 was a course that showed us we can make mistakes, learn from them, and handle the situation most efficiently. It would be better if we had an earlier control of the projects though, just to make sure we're all on the same page with our boss. Also, I think the platforms we used must be learned before this course and there should be some restrictions to take this class such as if you didn't take Java as your programming language you shouldn't be able to take this course, etc.
+
 # TIPS FOR NEXT YEAR STUDENTS
 
 * Start as soon as possible, time is very important. Try not to get stuck (especially in iteration 0), or you will regret it at the end.
